@@ -51,7 +51,12 @@
     <div class="section">
       <h2>Summary</h2>
       <p>{{ basics.summary }}</p>
-      <a class="btn" href="Nishanur_Rahman_CV.pdf" target="_blank">Download CV (PDF)</a>
+      <div class="cv-downloads">
+        {%- for cv in cv_downloads %}
+        <a class="btn{% if not loop.first %} secondary{% endif %}" href="{{ cv.file }}" target="_blank" title="{{ cv.hint }}">{{ cv.label }}</a>
+        {%- endfor %}
+      </div>
+      <p class="muted">This page is the complete, always-current record. The PDFs above are print-ready views — nothing is omitted, only condensed.</p>
     </div>
 
     <div class="section">

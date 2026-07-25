@@ -1,5 +1,5 @@
 <h1 align="center">Nishanur Rahman</h1>
-<p align="center"><em>Operations & Data Science Professional | AI/ML & LLM Automation</em></p>
+<p align="center"><em>Building Gen AI & LLM systems at Amazon — RAG, Agentic AI, ML | Data Science @ IIT Madras | Python · AWS</em></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/007cn/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a> <a href="https://github.com/007nishan"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a> <a href="https://orcid.org/0009-0007-8012-0182"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"></a> <a href="https://x.com/NishanXX7"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
@@ -14,7 +14,7 @@
 
 ## About
 
-Operations and Data Science professional with 3+ years across AI/ML product development, LLM-powered automation, full-stack web applications, and operational analytics. Currently building Gen AI-driven quality systems at Amazon's Last Mile operations — including self-improving RAG architectures, real-time dashboards, and SLA engines. Passionate about translating complex operational problems into scalable, data-driven solutions that directly prevent customer-facing defects. Background in Mechanical Engineering with an ongoing BS in Data Science from IIT Madras.
+Operations and Data Science professional at Amazon with 3+ years building Gen AI and LLM-powered automation for Last-Mile operations: self-improving RAG assistants, real-time quality dashboards, and AWS SLA engines that reduce operational defects. Experienced with LLMs, RAG, Reinforcement Learning, Python, and AWS. Pursuing a BS in Data Science and Applications at IIT Madras; background in Mechanical Engineering.
 
 ## Currently — Transportation Specialist @ Amazon
 
@@ -57,14 +57,14 @@ Operations and Data Science professional with 3+ years across AI/ML product deve
 ## Connect
 
 <p align="center">
-  <a href="https://007nishan.github.io/" title="Portfolio"><img alt="Portfolio" title="Portfolio" height="40" src="https://raw.githubusercontent.com/007nishan/007nishan.github.io/main/assets/icons/portfolio.svg?v=a4c36527"></a>
-  <a href="https://007nishan.github.io/Nishanur_Rahman_CV.pdf" title="Download CV (PDF)"><img alt="Download CV (PDF)" title="Download CV (PDF)" height="40" src="https://raw.githubusercontent.com/007nishan/007nishan.github.io/main/assets/icons/cv.svg?v=9c5a5cb9"></a>
-  <a href="https://www.linkedin.com/in/007cn/" title="LinkedIn"><img alt="LinkedIn" title="LinkedIn" height="40" src="https://raw.githubusercontent.com/007nishan/007nishan.github.io/main/assets/icons/linkedin.svg?v=d4f35b8a"></a>
-  <a href="https://github.com/007nishan" title="GitHub"><img alt="GitHub" title="GitHub" height="40" src="https://raw.githubusercontent.com/007nishan/007nishan.github.io/main/assets/icons/github.svg?v=34efb7ec"></a>
-  <a href="https://orcid.org/0009-0007-8012-0182" title="ORCID"><img alt="ORCID" title="ORCID" height="40" src="https://raw.githubusercontent.com/007nishan/007nishan.github.io/main/assets/icons/orcid.svg?v=ee3e2108"></a>
-  <a href="https://x.com/NishanXX7" title="X (Twitter)"><img alt="X (Twitter)" title="X (Twitter)" height="40" src="https://raw.githubusercontent.com/007nishan/007nishan.github.io/main/assets/icons/x.svg?v=359afc5a"></a>
-  <a href="mailto:nishan.rahman@yahoo.com" title="Email"><img alt="Email" title="Email" height="40" src="https://raw.githubusercontent.com/007nishan/007nishan.github.io/main/assets/icons/email.svg?v=69d16718"></a>
+  <a href="https://007nishan.github.io/" title="Portfolio"><img alt="Portfolio" title="Portfolio" height="40" src="https://raw.githubusercontent.com/007nishan/007nishan.github.io/main/assets/icons/portfolio-r2.svg?v=a4c36527"></a>
+  <a href="https://007nishan.github.io/Nishanur_Rahman_CV.pdf" title="Download CV (PDF)"><img alt="Download CV (PDF)" title="Download CV (PDF)" height="40" src="https://raw.githubusercontent.com/007nishan/007nishan.github.io/main/assets/icons/cv-r2.svg?v=9c5a5cb9"></a>
+  <a href="https://www.linkedin.com/in/007cn/" title="LinkedIn"><img alt="LinkedIn" title="LinkedIn" height="40" src="https://raw.githubusercontent.com/007nishan/007nishan.github.io/main/assets/icons/linkedin-r2.svg?v=d4f35b8a"></a>
+  <a href="https://github.com/007nishan" title="GitHub"><img alt="GitHub" title="GitHub" height="40" src="https://raw.githubusercontent.com/007nishan/007nishan.github.io/main/assets/icons/github-r2.svg?v=34efb7ec"></a>
+  <a href="https://orcid.org/0009-0007-8012-0182" title="ORCID"><img alt="ORCID" title="ORCID" height="40" src="https://raw.githubusercontent.com/007nishan/007nishan.github.io/main/assets/icons/orcid-r2.svg?v=ee3e2108"></a>
+  <a href="https://x.com/NishanXX7" title="X (Twitter)"><img alt="X (Twitter)" title="X (Twitter)" height="40" src="https://raw.githubusercontent.com/007nishan/007nishan.github.io/main/assets/icons/x-r2.svg?v=359afc5a"></a>
+  <a href="mailto:nishan.rahman@yahoo.com" title="Email"><img alt="Email" title="Email" height="40" src="https://raw.githubusercontent.com/007nishan/007nishan.github.io/main/assets/icons/email-r2.svg?v=69d16718"></a>
 </p>
 
 ---
-<p align="center"><sub>Last updated 2026-07-12 · <a href="https://007nishan.github.io/">https://007nishan.github.io/</a></sub></p>
+<p align="center"><sub>Last updated 2026-07-25 · <a href="https://007nishan.github.io/">https://007nishan.github.io/</a></sub></p>

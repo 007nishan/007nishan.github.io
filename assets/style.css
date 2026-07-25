@@ -257,6 +257,8 @@ code, pre, .diagram { font-family: var(--font-family-mono); }
   border-color: var(--color-primary-black);
 }
 .btn.secondary:hover { background-color: var(--color-primary-black); color: var(--color-primary-white); }
+.cv-downloads { display: flex; flex-wrap: wrap; gap: var(--spacing-sm); align-items: center; }
+.cv-downloads .btn { margin: var(--spacing-sm) 0 0 0; }
 
 /* ---- Footer (dark, per kit) ---- */
 .site-footer {

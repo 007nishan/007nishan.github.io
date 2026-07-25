@@ -18,6 +18,7 @@ Thumbs.db
 # The generators (build/build_linkedin.py, build/build_kg.py) are kept; only
 # their outputs are kept private. The public site is CV-only.
 linkedin.md
+linkedin-playbook.md
 knowledge-graph/
 # Only the public CV page is published; the multi-page site is not.
 projects.html

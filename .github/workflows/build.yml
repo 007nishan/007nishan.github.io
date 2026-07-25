@@ -38,28 +38,38 @@ jobs:
       - name: Build all surfaces (site + CV .tex/.docx; internal artifacts stay local)
         run: python build/build.py
 
-      - name: Compile CV PDF (LaTeX)
+      - name: Compile all CV PDFs (LaTeX — Resume 1-page, CV 2-page, Full)
         uses: xu-cheng/latex-action@v3
         with:
-          root_file: Nishanur_Rahman_CV.tex
+          # One compile step, all three variants (space-separated root files).
+          root_file: |
+            Nishanur_Rahman_Resume.tex
+            Nishanur_Rahman_CV.tex
+            Nishanur_Rahman_CV_Full.tex
           working_directory: cv
           latexmk_use_xelatex: false
 
-      - name: Publish PDF to site root (downloadable at /Nishanur_Rahman_CV.pdf)
-        run: cp cv/Nishanur_Rahman_CV.pdf ./Nishanur_Rahman_CV.pdf
+      - name: Publish PDFs to site root (downloadable at /<name>.pdf)
+        run: |
+          cp cv/Nishanur_Rahman_Resume.pdf   ./Nishanur_Rahman_Resume.pdf
+          cp cv/Nishanur_Rahman_CV.pdf       ./Nishanur_Rahman_CV.pdf
+          cp cv/Nishanur_Rahman_CV_Full.pdf  ./Nishanur_Rahman_CV_Full.pdf
 
       - name: Commit ONLY public CV artifacts (never internal ones)
         run: |
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           # Explicit allowlist — no `git add -A`, so private artifacts
-          # (linkedin.md, knowledge-graph/, extra pages) can never be published.
-          git add README.md index.html Nishanur_Rahman_CV.pdf \
-                  cv/Nishanur_Rahman_CV.tex cv/Nishanur_Rahman_CV.docx cv/Nishanur_Rahman_CV.pdf
+          # (linkedin.md, linkedin-playbook.md, knowledge-graph/, extra pages) can never be published.
+          git add README.md index.html \
+                  Nishanur_Rahman_Resume.pdf Nishanur_Rahman_CV.pdf Nishanur_Rahman_CV_Full.pdf \
+                  cv/Nishanur_Rahman_Resume.tex  cv/Nishanur_Rahman_Resume.docx  cv/Nishanur_Rahman_Resume.pdf \
+                  cv/Nishanur_Rahman_CV.tex      cv/Nishanur_Rahman_CV.docx      cv/Nishanur_Rahman_CV.pdf \
+                  cv/Nishanur_Rahman_CV_Full.tex cv/Nishanur_Rahman_CV_Full.docx cv/Nishanur_Rahman_CV_Full.pdf
           if git diff --cached --quiet; then
             echo "No changes to commit."
           else
-            git commit -m "chore: rebuild CV from resume.json [skip ci]"
+            git commit -m "chore: rebuild CV variants from resume.json [skip ci]"
             git push
           fi
 

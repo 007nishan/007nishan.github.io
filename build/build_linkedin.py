@@ -44,26 +44,34 @@ def build(d):
     skills = {g["name"]: g["keywords"] for g in d["skills"]}
     current = d["work"][0]
 
+    # ---- Canonical LinkedIn copy lives in resume.json -> x_linkedin (DRY, approved
+    #      2026-07-25). Fall back to a derived draft only if that block is absent. ----
+    li = d.get("x_linkedin") or {}
+
     # ---- Headline: front-load highest-MI role terms + domains ----
-    headline = ("Gen AI & LLM Automation at Amazon | RAG · Self-Improving Systems | "
-                "Data Science @ IIT Madras | Python · AWS · Full-Stack")
+    headline = li.get("headline") or (
+        "Gen AI & LLM Automation at Amazon | RAG · Self-Improving Systems | "
+        "Data Science @ IIT Madras | Python · AWS · Full-Stack")
     if len(headline) > LIMITS["headline"]:
         headline = headline[:LIMITS["headline"]]
 
     # ---- About: first 2 lines carry the signal (shown before "see more") ----
-    about_lead = ("I build Gen AI systems that prevent defects in Amazon's Last Mile operations — "
-                  "self-improving RAG assistants, real-time quality dashboards, and SLA engines.")
-    about_line2 = ("Operations + Data Science, 3+ years turning messy operational problems into "
-                   "scalable, LLM-powered automation.")
-    featured_projects = current["highlights"][:4]
-    about_body = "\n\n".join([
-        about_lead + " " + about_line2,
-        "What I work on:",
-        "\n".join(f"• {p['name']} — {p['description'].split('.')[0]}." for p in featured_projects),
-        "Toolkit: " + ", ".join(skills["AI/ML"] + skills["Languages"][:3] + ["AWS"]) + ".",
-        "Currently pursuing a BS in Data Science & Applications at IIT Madras. "
-        "Open to conversations on applied AI/ML, LLM systems, and operations analytics.",
-    ])
+    if li.get("about"):
+        about_body = li["about"]
+    else:
+        about_lead = ("I build Gen AI systems that prevent defects in Amazon's Last Mile operations — "
+                      "self-improving RAG assistants, real-time quality dashboards, and SLA engines.")
+        about_line2 = ("Operations + Data Science, 3+ years turning messy operational problems into "
+                       "scalable, LLM-powered automation.")
+        featured_projects = current["highlights"][:4]
+        about_body = "\n\n".join([
+            about_lead + " " + about_line2,
+            "What I work on:",
+            "\n".join(f"• {p['name']} — {p['description'].split('.')[0]}." for p in featured_projects),
+            "Toolkit: " + ", ".join(skills["AI/ML"] + skills["Languages"][:3] + ["AWS"]) + ".",
+            "Currently pursuing a BS in Data Science & Applications at IIT Madras. "
+            "Open to conversations on applied AI/ML, LLM systems, and operations analytics.",
+        ])
 
     # ---- High-value keyword bank (mutual information with recruiter search) ----
     keyword_bank = sorted(set(
