@@ -124,8 +124,9 @@ def main():
         ("x", "X (Twitter)", "X", True),
         ("email", "Email", "email", False),
     ]
+    from build_icons import icon_filename
     connect = [
-        {"key": k, "label": lbl, "url": link_for[res], "blank": blank}
+        {"key": k, "file": icon_filename(k), "label": lbl, "url": link_for[res], "blank": blank}
         for k, lbl, res, blank in connect_spec if link_for.get(res)
     ]
 

@@ -13,6 +13,11 @@ HERE = os.path.dirname(os.path.abspath(__file__))
 ROOT = os.path.dirname(HERE)
 ICON_DIR = os.path.join(ROOT, "assets", "icons")
 
+# Bump this to force brand-new icon URLs whenever the logos change. A never-seen
+# filename is the only thing GitHub's camo proxy and browser caches cannot serve
+# stale. Consumers (build_site, build_readme) import ICON_REV to build filenames.
+ICON_REV = "r2"
+
 ORDER = ["portfolio", "cv", "linkedin", "github", "orcid", "x", "email"]
 LABELS = {
     "portfolio": "Portfolio",
@@ -52,13 +57,23 @@ def tile_svg(color, path_d):
     )
 
 
+def icon_filename(key):
+    """Revisioned filename, e.g. 'cv-r2.svg'."""
+    return f"{key}-{ICON_REV}.svg"
+
+
 def main():
     os.makedirs(ICON_DIR, exist_ok=True)
+    # Remove stale revisions so old cached files don't linger in the repo.
+    for old in os.listdir(ICON_DIR):
+        if old.endswith(".svg"):
+            os.remove(os.path.join(ICON_DIR, old))
     for key in ORDER:
         svg = tile_svg(COLORS[key], PATHS[key])
-        with open(os.path.join(ICON_DIR, f"{key}.svg"), "w", encoding="utf-8") as f:
+        with open(os.path.join(ICON_DIR, icon_filename(key)), "w", encoding="utf-8") as f:
             f.write(svg)
-    print(f"[build_icons] wrote {len(ORDER)} tiles: {', '.join(ORDER)}")
+    print(f"[build_icons] wrote {len(ORDER)} tiles (rev {ICON_REV}): "
+          + ", ".join(icon_filename(k) for k in ORDER))
 
 
 if __name__ == "__main__":
