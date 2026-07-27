@@ -9,7 +9,7 @@
   },
   "basics": {
     "name": "Nishanur Rahman",
-    "label": "Building Gen AI & LLM systems at Amazon — RAG, Agentic AI, ML | Data Science @ IIT Madras | Python · AWS",
+    "label": "Building Gen AI & Automation at Amazon | LLMs, RAG, Agentic AI, ML | Data Science @ IIT Madras | Ex-TA, NPTEL Joy of Computing | Python · AWS",
     "image": "assets/profile.jpg",
     "imageAbsolute": "https://007nishan.github.io/assets/profile.jpg",
     "email": "nishan.rahman@yahoo.com",
@@ -61,8 +61,8 @@
       "highlights": [
         {
           "name": "Resolve-It — LLM Powered Andon Cord",
-          "description": "Built an LLM-powered Andon Cord enabling auditors to raise SOP doubts from GeoStudio in one click. System performs semantic retrieval against Policy 2.0 and verified responses, generates AI suggestions for POC validation, and delivers resolutions in ~5 minutes. Implements Human Feedback Reinforcement Learning — managers approve, reject, or edit responses daily, making the system self-improving. Impact: ~200 min/day recovered across 20 auditors.",
-          "x_shortDescription": "Built an LLM-powered Andon Cord for auditor SOP doubts — semantic retrieval over verified policy with Human-Feedback RL. Recovered ~200 min/day across 20 auditors."
+          "description": "Built an LLM-powered Andon Cord that lets auditors raise SOP doubts from GeoStudio. It runs semantic retrieval against Policy 2.0 and verified responses and returns SOP-grounded answers instantly, with AI suggestions for POC validation. Implements Human-Feedback Reinforcement Learning — managers approve, reject, or edit responses daily, making the system self-improving.",
+          "x_shortDescription": "Built an LLM-powered Andon Cord for auditor SOP doubts — returns verified, SOP-grounded answers, self-improving through Human-Feedback Reinforcement Learning."
         },
         {
           "name": "Real-Time Revert Dashboard",
@@ -71,8 +71,13 @@
         },
         {
           "name": "Slack Workflow Based Andon Cord",
-          "description": "Deployed a Slack-integrated anonymous doubt resolution workflow enabling auditors to raise SOP, process, and tool queries while maintaining complete anonymity. Each submission receives a unique Ticket ID, routed to managers with Answer, Assign, or Check Status options. Resolutions delivered via Slack DM and posted in team channel for organization-wide reference — ensuring consistent understanding of dynamic procedures.",
-          "x_shortDescription": "Deployed a Slack workflow for anonymous SOP/process/tool queries — ticketed routing to managers with DM and team-channel resolution."
+          "description": "Deployed Slack-based Andon Cord workflows for multiple teams across Amazon's Last Mile Analytics and Quality (LMAQ) organization. Employees at any level raise SOP, process, and tool queries anonymously; each gets a unique Ticket ID and routes to managers with Answer, Assign, or Check Status options. Resolutions are delivered via Slack DM and posted to the team channel — creating a two-way channel between employees and leadership and keeping dynamic procedures transparent across the org.",
+          "x_shortDescription": "Deployed Slack-based Andon Cord workflows across Amazon Last Mile Analytics and Quality (LMAQ) teams — anonymous, ticketed SOP/process/tool queries routed to managers, with resolutions shared team-wide. A two-way channel between employees and leadership."
+        },
+        {
+          "name": "RDR Automation Platform (Browser-based)",
+          "description": "Built a browser-based automation suite (Tampermonkey userscripts) on the team's GeoEditor/RDR audit tool that turned a largely manual platform into an automation-powered one. It drives the tool the way an auditor would — signal-based automation for deterministic steps and an embedded LLM for human-judgment steps — and interacts with multiple platforms in real time over their APIs, automating cross-platform workflows that were previously manual. Includes a local learning \"Brain\" that trains on accumulating human labels, so judgment quality improves over time.",
+          "x_shortDescription": "Built a Tampermonkey automation suite on the team's GeoEditor/RDR tool — signal-based automation plus an embedded LLM for judgment steps, with real-time cross-platform API interaction that automated previously-manual workflows."
         },
         {
           "name": "AWS Hosted SLA Engine and Dashboard for Slack Workflow",
@@ -185,13 +190,13 @@
       "name": "Resolve-It 2.0 — Self-Improving GenAI Andon Cord",
       "event": "LMAQ GenAI Hackathon 2026",
       "url": "https://hack.amazon.com/#lmaqgenai2026/ideas/138436",
-      "tagline": "Conversational RAG assistant with live case context and human-in-the-loop ticketing",
+      "tagline": "Real-time conversational bot, specialized per team, that evolves Resolve-It into a self-improving embedded assistant — grounded RAG with human-in-the-loop, verified-leadership feedback",
       "year": "2026",
       "status": "Prototype submitted for review with the Data Governance team.",
       "highlights": [
         {
           "name": "Live Conversational Bot",
-          "description": "Enhanced Resolve-It into a chatbot embedded directly in GeoStudio that loads live case context, letting auditors converse for instant, SOP-grounded guidance — making the system faster and more robust than the one-click predecessor."
+          "description": "Enhanced Resolve-It into a chatbot embedded directly in GeoStudio that loads live case context, letting auditors converse for instant, SOP-grounded guidance — making the system faster and more robust than the original tool."
         },
         {
           "name": "Grounded RAG + Guardrails",
@@ -463,8 +468,8 @@
     }
   ],
   "x_linkedin": {
-    "headline": "Building Gen AI & LLM systems at Amazon — RAG, Agentic AI, ML | Data Science @ IIT Madras | Python · AWS",
-    "about": "I build Gen AI and LLM-powered systems for Amazon's Last-Mile operations: self-improving RAG assistants, real-time quality dashboards, and AWS SLA engines that reduce operational defects.\n\nOver 3+ years I moved from mechanical engineering into operations and data science, and now focus on turning high-volume operational problems into scalable, LLM-powered automation.\n\nSelected work at Amazon:\n\n- Resolve-It — an LLM-powered \"Andon Cord\" for auditors. It runs semantic retrieval over verified policy and returns SOP-grounded answers in about five minutes. Managers approve or edit responses daily, so the system improves through Human-Feedback Reinforcement Learning. Recovered about 200 minutes per day across 20 auditors.\n- Real-Time Revert Dashboard — an internal web application that replaced manual quality reporting with role-aware KPIs computed on every request, for auditors, managers, and skip-level leaders.\n- AWS-hosted SLA Engine — tracks ticket lifecycle metrics and automatically escalates tickets past SLA.\n\nMost recently I extended Resolve-It into a conversational, grounded RAG assistant with human-in-the-loop ticketing for a Gen AI hackathon, designed to support 300+ auditors across three sites.\n\nToolkit: Python, SQL, LLMs, RAG, Reinforcement Learning, PyTorch, TensorFlow, Pandas, NumPy, NetworkX, Flask, and AWS.\n\nPursuing a BS in Data Science and Applications at IIT Madras. Open to discussing applied AI/ML, LLM systems, and operations analytics.",
+    "headline": "Building Gen AI & Automation at Amazon | LLMs, RAG, Agentic AI, ML | Data Science @ IIT Madras | Ex-TA, NPTEL Joy of Computing | Python · AWS",
+    "about": "I build Gen AI, LLM, and automation systems for Amazon's Last-Mile operations — reducing defects and turning manual work into automation.\n\nFrom mechanical engineering to data science, over 3+ years, my focus is simple: use AI to fix operational problems at scale.\n\nWhat I've built at Amazon:\n\n• Resolve-It — an LLM \"Andon Cord\" giving auditors verified, SOP-grounded answers that improve daily from human feedback (RAG + HFRL).\n• Resolve-It 2.0 — a team-specialized conversational bot that keeps learning from leadership feedback, stays grounded, and tickets on SLA. Built for a Gen AI hackathon, scoped to serve 300+ auditors across 3 sites.\n• RDR Automation Platform — browser automation that turned a manual audit tool into an automated one, with an LLM for judgment calls and real-time cross-platform APIs.\n• Slack Andon Cord — anonymous, ticketed Q&A across LMAQ teams; a two-way channel between employees and leadership.\n• Revert Dashboard + AWS SLA Engine — live quality KPIs and automatic SLA escalation.\n\nBefore Amazon, I was a Teaching Assistant for NPTEL's \"Joy of Computing using Python\" — where my journey began — supporting one of its 60,000-student cohorts.\n\nToolkit: Python, SQL, LLMs, RAG, Reinforcement Learning, PyTorch, TensorFlow, Flask, AWS.\n\nPursuing a BS in Data Science at IIT Madras. Open to talking about applied AI/ML and LLM systems.",
     "note": "Approved 2026-07-25. Zero-temperature Amazon-style copy; build_linkedin.py renders these verbatim."
   }
 }

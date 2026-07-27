@@ -1,5 +1,5 @@
 <h1 align="center">Nishanur Rahman</h1>
-<p align="center"><em>Building Gen AI & LLM systems at Amazon — RAG, Agentic AI, ML | Data Science @ IIT Madras | Python · AWS</em></p>
+<p align="center"><em>Building Gen AI & Automation at Amazon | LLMs, RAG, Agentic AI, ML | Data Science @ IIT Madras | Ex-TA, NPTEL Joy of Computing | Python · AWS</em></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/007cn/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a> <a href="https://github.com/007nishan"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a> <a href="https://orcid.org/0009-0007-8012-0182"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"></a> <a href="https://x.com/NishanXX7"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
@@ -18,11 +18,11 @@ Operations and Data Science professional at Amazon with 3+ years building Gen AI
 
 ## Currently — Transportation Specialist @ Amazon
 
-- **Resolve-It — LLM Powered Andon Cord** — Built an LLM-powered Andon Cord enabling auditors to raise SOP doubts from GeoStudio in one click.
+- **Resolve-It — LLM Powered Andon Cord** — Built an LLM-powered Andon Cord that lets auditors raise SOP doubts from GeoStudio.
 - **Real-Time Revert Dashboard** — Built an internal web application transforming manual quality reporting into an always-current intelligence platform.
-- **Slack Workflow Based Andon Cord** — Deployed a Slack-integrated anonymous doubt resolution workflow enabling auditors to raise SOP, process, and tool queries while maintaining complete anonymity.
+- **Slack Workflow Based Andon Cord** — Deployed Slack-based Andon Cord workflows for multiple teams across Amazon's Last Mile Analytics and Quality (LMAQ) organization.
+- **RDR Automation Platform (Browser-based)** — Built a browser-based automation suite (Tampermonkey userscripts) on the team's GeoEditor/RDR audit tool that turned a largely manual platform into an automation-powered one.
 - **AWS Hosted SLA Engine and Dashboard for Slack Workflow** — Engineered an SLA tracking engine monitoring ticket lifecycle metrics — raise-to-resolution time, escalation rates, and manager approval timelines.
-- **Project Prophesy** — Built a proactive detection mechanism that flags repeat-defect addresses prone to escalation using multi-signal analysis, shifting defect handling from reactive to preventive.
 
 ## Skills
 
@@ -40,7 +40,7 @@ Operations and Data Science professional at Amazon with 3+ years building Gen AI
 
 ## Hackathons
 
-- **[Resolve-It 2.0 — Self-Improving GenAI Andon Cord](https://hack.amazon.com/#lmaqgenai2026/ideas/138436)** — LMAQ GenAI Hackathon 2026 (2026). Conversational RAG assistant with live case context and human-in-the-loop ticketing.
+- **[Resolve-It 2.0 — Self-Improving GenAI Andon Cord](https://hack.amazon.com/#lmaqgenai2026/ideas/138436)** — LMAQ GenAI Hackathon 2026 (2026). Real-time conversational bot, specialized per team, that evolves Resolve-It into a self-improving embedded assistant — grounded RAG with human-in-the-loop, verified-leadership feedback.
 
 ## Certifications & Awards
 
