@@ -273,6 +273,51 @@ code, pre, .diagram { font-family: var(--font-family-mono); }
 .site-footer a { color: #cccccc; }
 .site-footer a:hover { color: var(--color-primary-white); }
 
+/* ---- Ask my CV (client-side KG search widget) ---- */
+.kg-search { margin: var(--spacing-md) 0; }
+.kg-input {
+  width: 100%;
+  font-family: var(--font-family-sans);
+  font-size: 1rem;
+  padding: 12px var(--spacing-md);
+  border: 1px solid var(--color-neutral-light);
+  border-radius: var(--radius-sm);
+  background: var(--color-surface-subtle);
+  color: var(--color-neutral-dark);
+  transition: border-color 0.15s ease, box-shadow 0.15s ease;
+}
+.kg-input:focus {
+  outline: none;
+  border-color: var(--color-primary-blue);
+  box-shadow: 0 0 0 3px rgba(0, 113, 154, 0.15);
+  background: var(--color-primary-white);
+}
+.kg-input:disabled { color: var(--color-neutral-medium); }
+.kg-results { margin-top: var(--spacing-md); }
+.kg-hit {
+  border: 1px solid var(--color-neutral-light);
+  border-left: 3px solid var(--color-primary-blue);
+  border-radius: var(--radius-sm);
+  padding: var(--spacing-md);
+  margin-bottom: var(--spacing-sm);
+  background: var(--color-primary-white);
+}
+.kg-hit-head { display: flex; align-items: baseline; flex-wrap: wrap; gap: var(--spacing-sm); }
+.kg-hit-head strong { font-family: var(--font-family-serif); font-size: 1.1rem; }
+.kg-type {
+  font-family: var(--font-family-sans);
+  font-size: 0.7rem;
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+  color: var(--color-primary-blue);
+  background: var(--color-surface-muted);
+  border: 1px solid var(--color-neutral-light);
+  border-radius: var(--radius-sm);
+  padding: 1px 6px;
+}
+.kg-score { margin-left: auto; font-family: var(--font-family-mono); font-size: 0.8rem; color: var(--color-neutral-medium); }
+.kg-summary { margin: var(--spacing-xs) 0 0; font-size: 0.95rem; color: var(--color-neutral-dark); }
+
 /* ---- Responsive ---- */
 @media (max-width: 900px) {
   .tagline h1 { font-size: 2.2rem; }

@@ -33,7 +33,9 @@ jobs:
           python-version: "3.12"
 
       - name: Install Python deps
-        run: pip install jinja2 python-docx
+        # numpy is allowed for the KG + NN "Ask my CV" spoke (build/build_kg_nn.py).
+        # v0 is pure-stdlib; numpy is pre-installed for the v1 learned re-ranker.
+        run: pip install -r requirements.txt
 
       - name: Build all surfaces (site + CV .tex/.docx; internal artifacts stay local)
         run: python build/build.py
@@ -60,8 +62,13 @@ jobs:
           git config user.name  "github-actions[bot]"
           git config user.email "github-actions[bot]@users.noreply.github.com"
           # Explicit allowlist — no `git add -A`, so private artifacts
-          # (linkedin.md, linkedin-playbook.md, knowledge-graph/, extra pages) can never be published.
-          git add README.md index.html \
+          # (linkedin.md, linkedin-playbook.md, extra pages) can never be published.
+          # Task 3: the CV knowledge graph + the served "Ask my CV" embeddings ARE
+          # published (knowledge-graph/cv-graph.json + assets/kg/cv-embeddings.json).
+          git add README.md index.html assets/style.css \
+                  knowledge-graph/cv-graph.json \
+                  assets/kg/cv-embeddings.json \
+                  assets/kg/kg-search.js \
                   Nishanur_Rahman_Resume.pdf Nishanur_Rahman_CV.pdf Nishanur_Rahman_CV_Full.pdf \
                   cv/Nishanur_Rahman_Resume.tex  cv/Nishanur_Rahman_Resume.docx  cv/Nishanur_Rahman_Resume.pdf \
                   cv/Nishanur_Rahman_CV.tex      cv/Nishanur_Rahman_CV.docx      cv/Nishanur_Rahman_CV.pdf \

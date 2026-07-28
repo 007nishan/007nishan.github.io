@@ -18,7 +18,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=Crimson+Text:ital,wght@0,400;0,700;1,400&family=Libre+Franklin:wght@400;500;700&family=JetBrains+Mono&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="assets/style.css?v=d3642a2a">
+  <link rel="stylesheet" href="assets/style.css?v=bd1bcd9e">
 
   <script type="application/ld+json">
   {
@@ -104,19 +104,19 @@
 
   <!-- Connect: clickable self-hosted logo tiles with hover tooltips -->
   <div class="social-links">    <a class="social-tile" href="https://007nishan.github.io/" data-tip="Portfolio" aria-label="Portfolio">
-      <img src="assets/icons/portfolio-r2.svg?v=d3642a2a" alt="Portfolio" width="40" height="40">
+      <img src="assets/icons/portfolio-r2.svg?v=bd1bcd9e" alt="Portfolio" width="40" height="40">
     </a>    <a class="social-tile" href="https://007nishan.github.io/Nishanur_Rahman_CV.pdf" data-tip="Download CV (PDF)" aria-label="Download CV (PDF)" target="_blank" rel="noopener">
-      <img src="assets/icons/cv-r2.svg?v=d3642a2a" alt="Download CV (PDF)" width="40" height="40">
+      <img src="assets/icons/cv-r2.svg?v=bd1bcd9e" alt="Download CV (PDF)" width="40" height="40">
     </a>    <a class="social-tile" href="https://www.linkedin.com/in/007cn/" data-tip="LinkedIn" aria-label="LinkedIn" target="_blank" rel="noopener">
-      <img src="assets/icons/linkedin-r2.svg?v=d3642a2a" alt="LinkedIn" width="40" height="40">
+      <img src="assets/icons/linkedin-r2.svg?v=bd1bcd9e" alt="LinkedIn" width="40" height="40">
     </a>    <a class="social-tile" href="https://github.com/007nishan" data-tip="GitHub" aria-label="GitHub" target="_blank" rel="noopener">
-      <img src="assets/icons/github-r2.svg?v=d3642a2a" alt="GitHub" width="40" height="40">
+      <img src="assets/icons/github-r2.svg?v=bd1bcd9e" alt="GitHub" width="40" height="40">
     </a>    <a class="social-tile" href="https://orcid.org/0009-0007-8012-0182" data-tip="ORCID" aria-label="ORCID" target="_blank" rel="noopener">
-      <img src="assets/icons/orcid-r2.svg?v=d3642a2a" alt="ORCID" width="40" height="40">
+      <img src="assets/icons/orcid-r2.svg?v=bd1bcd9e" alt="ORCID" width="40" height="40">
     </a>    <a class="social-tile" href="https://x.com/NishanXX7" data-tip="X (Twitter)" aria-label="X (Twitter)" target="_blank" rel="noopener">
-      <img src="assets/icons/x-r2.svg?v=d3642a2a" alt="X (Twitter)" width="40" height="40">
+      <img src="assets/icons/x-r2.svg?v=bd1bcd9e" alt="X (Twitter)" width="40" height="40">
     </a>    <a class="social-tile" href="mailto:nishan.rahman@yahoo.com" data-tip="Email" aria-label="Email">
-      <img src="assets/icons/email-r2.svg?v=d3642a2a" alt="Email" width="40" height="40">
+      <img src="assets/icons/email-r2.svg?v=bd1bcd9e" alt="Email" width="40" height="40">
     </a>  </div>
 
   <main class="container">
@@ -124,8 +124,34 @@
     <div class="section">
       <h2>Summary</h2>
       <p>Operations and Data Science professional at Amazon with 3+ years building Gen AI and LLM-powered automation for Last-Mile operations: self-improving RAG assistants, real-time quality dashboards, and AWS SLA engines that reduce operational defects. Experienced with LLMs, RAG, Reinforcement Learning, Python, and AWS. Pursuing a BS in Data Science and Applications at IIT Madras; background in Mechanical Engineering.</p>
-      <div class="cv-downloads">        <a class="btn" href="Nishanur_Rahman_Resume.pdf" target="_blank" title="Concise screening version">Resume (1-page)</a>        <a class="btn secondary" href="Nishanur_Rahman_CV.pdf" target="_blank" title="Standard professional CV">CV (2-page)</a>        <a class="btn secondary" href="Nishanur_Rahman_CV_Full.pdf" target="_blank" title="Complete record — every role &amp; certification">Full CV</a>      </div>
+      <div class="cv-downloads">        <a class="btn" href="Nishanur_Rahman_CV_Full.pdf" target="_blank" title="Complete record — every role, project &amp; certification">Resume</a>      </div>
       <p class="muted">This page is the complete, always-current record. The PDFs above are print-ready views — nothing is omitted, only condensed.</p>
+    </div>
+
+    <!-- Ask my CV: client-side semantic search over the CV knowledge graph.
+         Trained offline (build/build_kg_nn.py); ranks in-browser (assets/kg/kg-search.js). -->
+    <div class="section" id="ask-my-cv">
+      <h2>Ask my CV</h2>
+      <p>Search my career by meaning, not keywords. Type a phrase — e.g.
+        <em>reinforcement learning</em>, <em>automation</em>, <em>SLA dashboard</em>,
+        or <em>teaching</em> — and the results below rank the most relevant items
+        from my CV knowledge graph, entirely in your browser.</p>
+      <div class="kg-search">
+        <input type="text" id="kg-query" class="kg-input"
+               data-embeddings="assets/kg/cv-embeddings.json"
+               placeholder="Loading search index…" autocomplete="off"
+               aria-label="Search my CV" disabled>
+      </div>
+      <div id="kg-results" class="kg-results"></div>
+      <p class="muted">
+        How it works: an ~89-node knowledge graph is built from my CV, each node is
+        turned into a hashing-trick TF-IDF vector offline (Weinberger et al. 2009;
+        Spärck Jones 1972), and your query is cosine-ranked against them in-browser
+        (Manning et al., <em>IIR</em> 2008). This is a real, reproducible information-retrieval
+        baseline — deliberately <strong>not</strong> a large language model, so on a
+        personal-scale graph the match is honest lexical + graph-structure overlap,
+        not claimed semantic understanding.
+      </p>
     </div>
 
     <div class="section">
@@ -204,6 +230,9 @@
   <footer class="site-footer">
     <p>© Nishanur Rahman · Last updated 2026-07-25</p>
   </footer>
+
+  <!-- Ask-my-CV client-side search (self-hosted, no CDN) -->
+  <script src="assets/kg/kg-search.js?v=bd1bcd9e" defer></script>
 
 </body>
 </html>

@@ -130,15 +130,12 @@ def main():
         for k, lbl, res, blank in connect_spec if link_for.get(res)
     ]
 
-    # Three downloadable CV variants (compiled by CI, served from site root). The
-    # website itself is the exhaustive record; these are the offline/print views.
+    # PUBLIC download: only the complete record, labelled "Resume". The 1-page and
+    # 2-page variants are still generated (build_cv_tex/docx) for the user's PERSONAL
+    # use, but are NOT surfaced on the public site.
     cv_downloads = [
-        {"file": "Nishanur_Rahman_Resume.pdf", "label": "Resume (1-page)",
-         "hint": "Concise screening version"},
-        {"file": "Nishanur_Rahman_CV.pdf", "label": "CV (2-page)",
-         "hint": "Standard professional CV"},
-        {"file": "Nishanur_Rahman_CV_Full.pdf", "label": "Full CV",
-         "hint": "Complete record — every role & certification"},
+        {"file": "Nishanur_Rahman_CV_Full.pdf", "label": "Resume",
+         "hint": "Complete record — every role, project & certification"},
     ]
 
     # Only CV-relevant data is passed to the public page. Internal-only sections

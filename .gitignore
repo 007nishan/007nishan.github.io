@@ -15,11 +15,15 @@ cv/*.synctex.gz
 Thumbs.db
 
 # Internal-only artifacts — generated locally/CI but NEVER published to the repo.
-# The generators (build/build_linkedin.py, build/build_kg.py) are kept; only
-# their outputs are kept private. The public site is CV-only.
+# The LinkedIn strategy outputs stay private (the human handles those separately).
 linkedin.md
 linkedin-playbook.md
-knowledge-graph/
+# NOTE: knowledge-graph/ is now PUBLISHED (Task 3 — real KG + NN "Ask my CV"
+# search). The graph (cv-graph.json) and the served embeddings (assets/kg/) ship
+# publicly; see .github/workflows/build.yml commit allowlist.
+# But the design doc + private metrics report stay LOCAL (build-internal only):
+knowledge-graph/TASK3-KG-NN-DESIGN.md
+knowledge-graph/kg-nn-report.json
 # Only the public CV page is published; the multi-page site is not.
 projects.html
 life.html

@@ -1,0 +1,9 @@
+# Build-time Python dependencies for the SSOT pipeline (CI: .github/workflows/build.yml).
+jinja2
+python-docx
+# numpy: allowed for the KG + NN "Ask my CV" spoke (build/build_kg_nn.py).
+# v0 ships a pure-stdlib hashing-trick + TF-IDF + cosine baseline (no numpy needed
+# at runtime), but numpy is pre-installed so the v1 learned re-ranker
+# (node2vec / word2vec, Grover & Leskovec 2016; Mikolov 2013) drops in without a
+# CI change. Kept numpy-only (no torch) to keep CI light.
+numpy

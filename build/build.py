@@ -29,6 +29,7 @@ SPOKES = {
     "cv_tex": "build_cv_tex",
     "docx": "build_docx",
     "kg": "build_kg",
+    "kg_nn": "build_kg_nn",
     "linkedin": "build_linkedin",
     "readme": "build_readme",
 }

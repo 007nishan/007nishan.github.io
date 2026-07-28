@@ -59,6 +59,32 @@
       <p class="muted">This page is the complete, always-current record. The PDFs above are print-ready views — nothing is omitted, only condensed.</p>
     </div>
 
+    <!-- Ask my CV: client-side semantic search over the CV knowledge graph.
+         Trained offline (build/build_kg_nn.py); ranks in-browser (assets/kg/kg-search.js). -->
+    <div class="section" id="ask-my-cv">
+      <h2>Ask my CV</h2>
+      <p>Search my career by meaning, not keywords. Type a phrase — e.g.
+        <em>reinforcement learning</em>, <em>automation</em>, <em>SLA dashboard</em>,
+        or <em>teaching</em> — and the results below rank the most relevant items
+        from my CV knowledge graph, entirely in your browser.</p>
+      <div class="kg-search">
+        <input type="text" id="kg-query" class="kg-input"
+               data-embeddings="assets/kg/cv-embeddings.json"
+               placeholder="Loading search index…" autocomplete="off"
+               aria-label="Search my CV" disabled>
+      </div>
+      <div id="kg-results" class="kg-results"></div>
+      <p class="muted">
+        How it works: an ~89-node knowledge graph is built from my CV, each node is
+        turned into a hashing-trick TF-IDF vector offline (Weinberger et al. 2009;
+        Spärck Jones 1972), and your query is cosine-ranked against them in-browser
+        (Manning et al., <em>IIR</em> 2008). This is a real, reproducible information-retrieval
+        baseline — deliberately <strong>not</strong> a large language model, so on a
+        personal-scale graph the match is honest lexical + graph-structure overlap,
+        not claimed semantic understanding.
+      </p>
+    </div>
+
     <div class="section">
       <h2>Skills</h2>
       {%- for group in skills %}
@@ -177,6 +203,9 @@
   <footer class="site-footer">
     <p>© {{ basics.name }} · Last updated {{ meta.lastModified }}</p>
   </footer>
+
+  <!-- Ask-my-CV client-side search (self-hosted, no CDN) -->
+  <script src="assets/kg/kg-search.js?v={{ asset_ver }}" defer></script>
 
 </body>
 </html>
