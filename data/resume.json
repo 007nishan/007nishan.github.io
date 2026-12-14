@@ -15,7 +15,7 @@
     "email": "nishan.rahman@yahoo.com",
     "phone": "+91-885-3185-390",
     "url": "https://007nishan.github.io/",
-    "summary": "Transportation Specialist I at Amazon since July 2024. I am the data point of contact for Repeat Defect Reduction (RDR) in Last Mile Analytics and Quality. I apply machine-learning methods to large delivery and quality data sets, and I raise data issues and patterns. With the team, I build otherwise complex Gen AI and automation products for Last Mile delivery quality: next-generation automated quality tools with direct customer impact, a third-party address search tool, an address-check engine, an AI-agent pilot, a Gen AI answer helper on AWS and Slack workflows. I work with Python, SQL, JavaScript, large language models and AWS. I am studying for a BS in Data Science and Applications at IIT Madras, after a B.Tech in Mechanical Engineering.",
+    "summary": "Transportation Specialist I at Amazon since July 2024. I am the data point of contact for Repeat Defect Reduction (RDR) in Last Mile Analytics and Quality. I apply machine-learning methods to large delivery and quality data sets, and I raise data issues and patterns. With the team, I make otherwise complex Gen AI and automation products for Last Mile delivery quality: next-generation automated quality tools with direct customer impact, a third-party address search tool, an address-check engine, an AI-agent pilot, a Gen AI answer helper, a live help desk and a ticket desk for process questions. I work with Python, SQL, JavaScript, large language models and AWS. I am studying for a BS in Data Science and Applications at IIT Madras, after a B.Tech in Mechanical Engineering.",
     "location": {
       "city": "Bengaluru",
       "region": "Karnataka",
@@ -70,39 +70,29 @@
           "x_shortDescription": "Third-party address checks in one click, and an address-check engine built through extended training rounds."
         },
         {
-          "name": "Live help workflow, with an AI-agent pilot",
-          "description": "A Slack workflow that sends each team member's question to an expert who is free now and records the answer. We also built and tested a pilot version on an AI agent.",
-          "x_shortDescription": "Sends each team member's question to an expert who is free now; a pilot version runs on an AI agent in testing."
+          "name": "Live help desk, with an AI-agent pilot",
+          "description": "A live help desk that sends each team member's question to an expert who is free now and records the answer. We also built and tested a pilot version on an AI agent.",
+          "x_shortDescription": "Sends each team member's question to an expert who is free now; a pilot version on an AI agent was built and tested."
         },
         {
-          "name": "Ticketing workflow in Slack, run on AWS",
-          "description": "A Slack workflow that gives each process question a ticket and an answer, run end to end on AWS with service-level clocks, escalation, hand-over when a manager is away, and a trail for every ticket. Four teams use it.",
-          "x_shortDescription": "A ticket and an answer for each process question, with service-level clocks and escalation on AWS; four teams use it."
+          "name": "Ticket desk for process questions",
+          "description": "A ticket desk that gives each process question a ticket and an answer. It runs end to end, with service-level clocks, escalation, hand-over when a manager is away, and a trail for every ticket. Four teams use it.",
+          "x_shortDescription": "A ticket and an answer for each process question, with service-level clocks and escalation; four teams use it."
         },
         {
-          "name": "Gen AI answer helper (AWS)",
-          "description": "An answer helper on AWS (Amazon Bedrock, Amazon Nova Pro) that suggests answers from the process guide, with its sections; managers approve each answer, and the approved answers improve the next ones.",
-          "x_shortDescription": "Suggests answers from the process guide with Amazon Bedrock and Amazon Nova Pro; managers approve each answer."
+          "name": "Gen AI answer helper",
+          "description": "An answer helper that suggests answers from the process guide, with its sections. Managers approve each answer, and the approved answers improve the next ones.",
+          "x_shortDescription": "Suggests answers from the process guide; managers approve each answer."
         },
         {
-          "name": "Dashboards (AWS and Amazon Quick)",
-          "description": "A web dashboard on AWS for quality before and after appeal, with views for each role, and an Amazon Quick dashboard with the daily case numbers, refreshed each day.",
+          "name": "Dashboards",
+          "description": "A web dashboard for quality before and after appeal, with views for each role, and a dashboard with the daily case numbers, refreshed each day.",
           "x_shortDescription": "Quality before and after appeal, and the daily case numbers."
         },
         {
-          "name": "Daily data pipelines",
-          "description": "Scripts that build the daily case lists from the quality data, check every count and send the files to the manager.",
+          "name": "Daily case lists",
+          "description": "The daily case lists for the team, made from the quality data, with every count checked.",
           "x_shortDescription": "The daily case lists, with every count checked."
-        },
-        {
-          "name": "Knowledge graph of the process guide",
-          "description": "A knowledge graph that links each tool to the sections of the process guide it serves, so that every rule and every answer can be traced to its source.",
-          "x_shortDescription": "Links each tool to the process-guide sections it serves."
-        },
-        {
-          "name": "Writing guide and checker",
-          "description": "A writing guide in plain words and an automatic checker that every team document passes before it goes out.",
-          "x_shortDescription": "A plain-words guide and a checker for every team document."
         },
         {
           "name": "Earlier work",
@@ -209,10 +199,6 @@
         {
           "name": "Learns from managers",
           "description": "Managers approve or reject each answer. Approved answers are added to the knowledge base, so the next answers are better."
-        },
-        {
-          "name": "Built on AWS",
-          "description": "Built on AWS with Amazon Bedrock."
         }
       ]
     }
@@ -473,7 +459,7 @@
   ],
   "x_linkedin": {
     "headline": "Data POC - RDR - Last Mile Analytics and Quality | Building Gen AI & Automation for Last Mile Delivery Quality at Amazon | LLMs, RAG, Agentic AI, ML | BS Data Science student @ IIT Madras | Ex-TA, NPTEL Joy of Computing",
-    "about": "I am a Transportation Specialist I at Amazon since July 2024. I am the data point of contact for Repeat Defect Reduction (RDR) in Last Mile Analytics and Quality.\n\nI apply machine-learning methods to large data sets, prepare insights for reports, and raise data issues and patterns.\n\nWith the team, I build otherwise complex Gen AI and automation products for Last Mile delivery quality, each tested on real case data:\n\n- Next-generation automated quality tools with direct customer impact: they help correct the delivery locations that drivers use, so that packages reach the right place.\n- A third-party address search tool and an address-check engine, built through extended training rounds.\n- A live help workflow that sends each team member's question to an expert who is free now, with a pilot version on an AI agent.\n- A ticketing workflow in Slack, run end to end on AWS with service-level clocks, escalation and a trail for every ticket; four teams use it.\n- A Gen AI answer helper on AWS (Amazon Bedrock, Amazon Nova Pro) that suggests answers from the process guide; managers approve each answer.\n- Dashboards on AWS and Amazon Quick for quality and the daily case numbers.\n\nBefore Amazon I was a teaching assistant for NPTEL's \"Joy of Computing using Python\".\n\nI am studying for a BS in Data Science at IIT Madras.",
+    "about": "I am a Transportation Specialist I at Amazon since July 2024. I am the data point of contact for Repeat Defect Reduction (RDR) in Last Mile Analytics and Quality.\n\nI apply machine-learning methods to large data sets, prepare insights for reports, and raise data issues and patterns.\n\nWith the team, I make otherwise complex Gen AI and automation products for Last Mile delivery quality, each tested on real case data:\n\n- Next-generation automated quality tools with direct customer impact: they help correct the delivery locations that drivers use, so that packages reach the right place.\n- A third-party address search tool and an address-check engine, built through extended training rounds.\n- A live help desk that sends each team member's question to an expert who is free now, with a pilot version on an AI agent.\n- A ticket desk for process questions that runs end to end, with service-level clocks, escalation and a trail for every ticket; four teams use it.\n- A Gen AI answer helper that suggests answers from the process guide; managers approve each answer.\n- Dashboards for quality and the daily case numbers.\n\nBefore Amazon I was a teaching assistant for NPTEL's \"Joy of Computing using Python\".\n\nI am studying for a BS in Data Science at IIT Madras.",
     "note": "Rewritten 14 Dec 2026 in plain words with true dates; build_linkedin.py renders these as they are."
   }
 }

@@ -14,15 +14,15 @@
 
 ## About
 
-Transportation Specialist I at Amazon since July 2024. I am the data point of contact for Repeat Defect Reduction (RDR) in Last Mile Analytics and Quality. I apply machine-learning methods to large delivery and quality data sets, and I raise data issues and patterns. With the team, I build otherwise complex Gen AI and automation products for Last Mile delivery quality: next-generation automated quality tools with direct customer impact, a third-party address search tool, an address-check engine, an AI-agent pilot, a Gen AI answer helper on AWS and Slack workflows. I work with Python, SQL, JavaScript, large language models and AWS. I am studying for a BS in Data Science and Applications at IIT Madras, after a B.Tech in Mechanical Engineering.
+Transportation Specialist I at Amazon since July 2024. I am the data point of contact for Repeat Defect Reduction (RDR) in Last Mile Analytics and Quality. I apply machine-learning methods to large delivery and quality data sets, and I raise data issues and patterns. With the team, I make otherwise complex Gen AI and automation products for Last Mile delivery quality: next-generation automated quality tools with direct customer impact, a third-party address search tool, an address-check engine, an AI-agent pilot, a Gen AI answer helper, a live help desk and a ticket desk for process questions. I work with Python, SQL, JavaScript, large language models and AWS. I am studying for a BS in Data Science and Applications at IIT Madras, after a B.Tech in Mechanical Engineering.
 
 ## Currently — Transportation Specialist I @ Amazon
 
 - **Next-generation automated quality tools** — Tools with direct customer impact, built and tested on real case data.
 - **Third-party address search tool and address-check engine** — A tool that runs the third-party map and address checks for a case in one click, and an engine that checks addresses, built through extended training rounds and tested on real cases.
-- **Live help workflow, with an AI-agent pilot** — A Slack workflow that sends each team member's question to an expert who is free now and records the answer.
-- **Ticketing workflow in Slack, run on AWS** — A Slack workflow that gives each process question a ticket and an answer, run end to end on AWS with service-level clocks, escalation, hand-over when a manager is away, and a trail for every ticket.
-- **Gen AI answer helper (AWS)** — An answer helper on AWS (Amazon Bedrock, Amazon Nova Pro) that suggests answers from the process guide, with its sections; managers approve each answer, and the approved answers improve the next ones.
+- **Live help desk, with an AI-agent pilot** — A live help desk that sends each team member's question to an expert who is free now and records the answer.
+- **Ticket desk for process questions** — A ticket desk that gives each process question a ticket and an answer.
+- **Gen AI answer helper** — An answer helper that suggests answers from the process guide, with its sections.
 
 ## Skills
 

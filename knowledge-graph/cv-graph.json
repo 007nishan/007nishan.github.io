@@ -273,53 +273,39 @@
       "summary": "A tool that runs the third-party map and address checks for a case in one click, and an engine that checks addresses, built through extended training rounds and tested on real cases. We also helped write the process guide for these cases."
     },
     {
-      "id": "proj_live_help_workflow_with_an_ai_agent_pilo",
+      "id": "proj_live_help_desk_with_an_ai_agent_pilot",
       "type": "project",
-      "label": "Live help workflow, with an AI-agent pilot",
+      "label": "Live help desk, with an AI-agent pilot",
       "org": "org_amazon",
-      "summary": "A Slack workflow that sends each team member's question to an expert who is free now and records the answer. We also built and tested a pilot version on an AI agent."
+      "summary": "A live help desk that sends each team member's question to an expert who is free now and records the answer. We also built and tested a pilot version on an AI agent."
     },
     {
-      "id": "proj_ticketing_workflow_in_slack_run_on_aws",
+      "id": "proj_ticket_desk_for_process_questions",
       "type": "project",
-      "label": "Ticketing workflow in Slack, run on AWS",
+      "label": "Ticket desk for process questions",
       "org": "org_amazon",
-      "summary": "A Slack workflow that gives each process question a ticket and an answer, run end to end on AWS with service-level clocks, escalation, hand-over when a manager is away, and a trail for every ticket. Four teams use it."
+      "summary": "A ticket desk that gives each process question a ticket and an answer. It runs end to end, with service-level clocks, escalation, hand-over when a manager is away, and a trail for every ticket. Four teams use it."
     },
     {
-      "id": "proj_gen_ai_answer_helper_aws",
+      "id": "proj_gen_ai_answer_helper",
       "type": "project",
-      "label": "Gen AI answer helper (AWS)",
+      "label": "Gen AI answer helper",
       "org": "org_amazon",
-      "summary": "An answer helper on AWS (Amazon Bedrock, Amazon Nova Pro) that suggests answers from the process guide, with its sections; managers approve each answer, and the approved answers improve the next ones."
+      "summary": "An answer helper that suggests answers from the process guide, with its sections. Managers approve each answer, and the approved answers improve the next ones."
     },
     {
-      "id": "proj_dashboards_aws_and_amazon_quick",
+      "id": "proj_dashboards",
       "type": "project",
-      "label": "Dashboards (AWS and Amazon Quick)",
+      "label": "Dashboards",
       "org": "org_amazon",
-      "summary": "A web dashboard on AWS for quality before and after appeal, with views for each role, and an Amazon Quick dashboard with the daily case numbers, refreshed each day."
+      "summary": "A web dashboard for quality before and after appeal, with views for each role, and a dashboard with the daily case numbers, refreshed each day."
     },
     {
-      "id": "proj_daily_data_pipelines",
+      "id": "proj_daily_case_lists",
       "type": "project",
-      "label": "Daily data pipelines",
+      "label": "Daily case lists",
       "org": "org_amazon",
-      "summary": "Scripts that build the daily case lists from the quality data, check every count and send the files to the manager."
-    },
-    {
-      "id": "proj_knowledge_graph_of_the_process_guide",
-      "type": "project",
-      "label": "Knowledge graph of the process guide",
-      "org": "org_amazon",
-      "summary": "A knowledge graph that links each tool to the sections of the process guide it serves, so that every rule and every answer can be traced to its source."
-    },
-    {
-      "id": "proj_writing_guide_and_checker",
-      "type": "project",
-      "label": "Writing guide and checker",
-      "org": "org_amazon",
-      "summary": "A writing guide in plain words and an automatic checker that every team document passes before it goes out."
+      "summary": "The daily case lists for the team, made from the quality data, with every count checked."
     },
     {
       "id": "proj_earlier_work",
@@ -814,52 +800,27 @@
     },
     {
       "from": "role_amazon_transportation_specialist_i",
-      "to": "proj_live_help_workflow_with_an_ai_agent_pilo",
+      "to": "proj_live_help_desk_with_an_ai_agent_pilot",
       "rel": "delivered"
     },
     {
       "from": "role_amazon_transportation_specialist_i",
-      "to": "proj_ticketing_workflow_in_slack_run_on_aws",
-      "rel": "delivered"
-    },
-    {
-      "from": "proj_ticketing_workflow_in_slack_run_on_aws",
-      "to": "sk_aws_cloud",
-      "rel": "uses"
-    },
-    {
-      "from": "role_amazon_transportation_specialist_i",
-      "to": "proj_gen_ai_answer_helper_aws",
-      "rel": "delivered"
-    },
-    {
-      "from": "proj_gen_ai_answer_helper_aws",
-      "to": "sk_aws_cloud",
-      "rel": "uses"
-    },
-    {
-      "from": "role_amazon_transportation_specialist_i",
-      "to": "proj_dashboards_aws_and_amazon_quick",
-      "rel": "delivered"
-    },
-    {
-      "from": "proj_dashboards_aws_and_amazon_quick",
-      "to": "sk_aws_cloud",
-      "rel": "uses"
-    },
-    {
-      "from": "role_amazon_transportation_specialist_i",
-      "to": "proj_daily_data_pipelines",
+      "to": "proj_ticket_desk_for_process_questions",
       "rel": "delivered"
     },
     {
       "from": "role_amazon_transportation_specialist_i",
-      "to": "proj_knowledge_graph_of_the_process_guide",
+      "to": "proj_gen_ai_answer_helper",
       "rel": "delivered"
     },
     {
       "from": "role_amazon_transportation_specialist_i",
-      "to": "proj_writing_guide_and_checker",
+      "to": "proj_dashboards",
+      "rel": "delivered"
+    },
+    {
+      "from": "role_amazon_transportation_specialist_i",
+      "to": "proj_daily_case_lists",
       "rel": "delivered"
     },
     {
