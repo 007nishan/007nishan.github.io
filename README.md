@@ -14,13 +14,13 @@
 
 ## About
 
-Transportation Specialist I at Amazon since July 2024. I am the data point of contact for Repeat Defect Reduction (RDR) in Last Mile Analytics and Quality; within RDR, I am also the point of contact and technical support for its audit team. I apply machine-learning methods to large audit and delivery data sets, and I raise data issues and patterns. With the team, I build otherwise complex Gen AI and automation products for delivery-quality audits: next-generation automated audit tools with direct customer impact, a third-party address search tool, an address-check engine, an AI-agent pilot, a Gen AI answer helper on AWS and Slack workflows. I work with Python, SQL, JavaScript, large language models and AWS. I am studying for a BS in Data Science and Applications at IIT Madras, after a B.Tech in Mechanical Engineering.
+Transportation Specialist I at Amazon since July 2024. I am the data point of contact for Repeat Defect Reduction (RDR) in Last Mile Analytics and Quality. I apply machine-learning methods to large delivery and quality data sets, and I raise data issues and patterns. With the team, I build otherwise complex Gen AI and automation products for Last Mile delivery quality: next-generation automated quality tools with direct customer impact, a third-party address search tool, an address-check engine, an AI-agent pilot, a Gen AI answer helper on AWS and Slack workflows. I work with Python, SQL, JavaScript, large language models and AWS. I am studying for a BS in Data Science and Applications at IIT Madras, after a B.Tech in Mechanical Engineering.
 
 ## Currently — Transportation Specialist I @ Amazon
 
-- **Next-generation automated audit tools** — Tools with direct customer impact, built and tested on real case data.
+- **Next-generation automated quality tools** — Tools with direct customer impact, built and tested on real case data.
 - **Third-party address search tool and address-check engine** — A tool that runs the third-party map and address checks for a case in one click, and an engine that checks addresses, built through extended training rounds and tested on real cases.
-- **Live help workflow, with an AI-agent pilot** — A Slack workflow that sends each auditor's question to an expert who is free now and records the answer.
+- **Live help workflow, with an AI-agent pilot** — A Slack workflow that sends each team member's question to an expert who is free now and records the answer.
 - **Ticketing workflow in Slack, run on AWS** — A Slack workflow that gives each process question a ticket and an answer, run end to end on AWS with service-level clocks, escalation, hand-over when a manager is away, and a trail for every ticket.
 - **Gen AI answer helper (AWS)** — An answer helper on AWS (Amazon Bedrock, Amazon Nova Pro) that suggests answers from the process guide, with its sections; managers approve each answer, and the approved answers improve the next ones.
 
@@ -40,7 +40,7 @@ Transportation Specialist I at Amazon since July 2024. I am the data point of co
 
 ## Hackathons
 
-- **[AI help desk for auditors]()** — Internal Gen AI hackathon, Amazon, 2026 (2026). A proof of concept that answers an auditor's question inside the audit tool, from the process guide and from answers that managers approved..
+- **[AI help desk for the team]()** — Internal Gen AI hackathon, Amazon, 2026 (2026). A proof of concept that answers a team member's question inside the work tool, from the process guide and from answers that managers approved..
 
 ## Certifications & Awards
 
