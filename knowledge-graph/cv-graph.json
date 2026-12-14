@@ -263,7 +263,7 @@
       "type": "project",
       "label": "Next-generation automated quality tools",
       "org": "org_amazon",
-      "summary": "Tools with direct customer impact, built and tested on real case data. They help correct the delivery locations that drivers use, and a person keeps every decision. One was trained on thousands of real cases and tested on cases kept apart."
+      "summary": "Tools with direct customer impact, built and tested on real case data. They help correct the delivery locations that drivers use, so that packages reach the right place. One was trained on thousands of real cases and tested on cases kept apart."
     },
     {
       "id": "proj_third_party_address_search_tool_and_addr",
