@@ -263,14 +263,14 @@
       "type": "project",
       "label": "Next-generation automated quality tools",
       "org": "org_amazon",
-      "summary": "Tools with direct customer impact, built and tested on real case data. They help correct the delivery locations that drivers use, so that packages reach the right place. One was trained on thousands of real cases and tested on cases kept apart."
+      "summary": "Tools with direct customer impact, built and tested on real case data. They help correct the delivery locations that drivers use, so that packages reach the right place. One, an address-mismatch check, stacks gradient-boosted decision trees and pattern rules with a logistic regression, and answers only when confident. Built on 4,267 labelled real cases, it was right on 98.7% of firm answers on 1,418 cases kept apart."
     },
     {
       "id": "proj_third_party_address_search_tool_and_addr",
       "type": "project",
       "label": "Third-party address search tool and address-check engine",
       "org": "org_amazon",
-      "summary": "A tool that runs the third-party map and address checks for a case in one click, and an engine that checks addresses, built through extended training rounds and tested on real cases. We also helped write the process guide for these cases."
+      "summary": "A tool that runs the third-party map and address checks for a case in one click, and an engine that checks addresses, built through extended training rounds and tested on real cases. The search tool sorts each case with ordered rules built from 502 real cases. The engine compares address parts with edit distance and Jaro-Winkler similarity, then types each difference with a decision list. We also helped write the process guide for these cases."
     },
     {
       "id": "proj_live_help_desk_with_an_ai_agent_pilot",
