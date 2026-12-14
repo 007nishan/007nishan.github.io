@@ -1,5 +1,5 @@
 <h1 align="center">Nishanur Rahman</h1>
-<p align="center"><em>Data POC - RDR - Last Mile Analytics and Quality | Building Gen AI & Automation for Last Mile Delivery Quality at Amazon | LLMs, RAG, Agentic AI, ML | BS Data Science student @ IIT Madras | Ex-TA, NPTEL Joy of Computing</em></p>
+<p align="center"><em>Data POC - RDR - Last Mile Analytics and Quality | Building generative AI, machine learning and automation so Amazon packages reach the right place | BS Data Science student, IIT Madras | Former Python teaching assistant</em></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/007cn/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a> <a href="https://github.com/007nishan"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a> <a href="https://orcid.org/0009-0007-8012-0182"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"></a> <a href="https://x.com/NishanXX7"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
@@ -14,15 +14,15 @@
 
 ## About
 
-Transportation Specialist I at Amazon since July 2024. I am the data point of contact for Repeat Defect Reduction (RDR) in Last Mile Analytics and Quality. I apply machine-learning methods to large delivery and quality data sets, and I raise data issues and patterns. With the team, I make otherwise complex Gen AI and automation products for Last Mile delivery quality: next-generation automated quality tools with direct customer impact, a third-party address search tool, an address-check engine, an AI-agent pilot, a Gen AI answer helper, a live help desk and a ticket desk for process questions. I work with Python, SQL, JavaScript, large language models and AWS. I am studying for a BS in Data Science and Applications at IIT Madras, after a B.Tech in Mechanical Engineering.
+Some addresses have the same delivery problem more than once. I use data and AI to reduce these repeat problems. I joined Amazon in July 2024 as a Transportation Specialist I. I am the data point of contact (POC) for Repeat Defect Reduction (RDR) in Last Mile Analytics and Quality. I study the delivery data first. Then, with my team, I make complex AI and automation products from what it shows: delivery-location tools, two address checks, a generative AI answer helper, a question desk, a live help desk and dashboards. I am studying for a Bachelor of Science (BS) in Data Science and Applications at IIT Madras, after a Bachelor of Technology in Mechanical Engineering.
 
 ## Currently — Transportation Specialist I @ Amazon
 
-- **Next-generation automated quality tools** — Tools with direct customer impact.
-- **Third-party address search tool and address-check engine** — The search tool sorts each case with an ordered decision list with explicit tie-breaks, built from 502 real cases and tested on a held-out 35%.
-- **Live help desk, with an AI-agent pilot** — A live help desk that sends each team member's question to an expert who is free now and records the answer.
-- **Ticket desk for process questions** — A ticket desk that gives each process question a ticket and an answer.
-- **Gen AI answer helper** — An answer helper that suggests answers from the process guide, with its sections.
+- **Next-generation automated quality tools** — Tools with direct customer impact: they help correct the delivery locations that drivers use, so that packages reach the right place.
+- **Delivery-instructions check** — It tells whether the instructions for an address name a different address.
+- **Address-check engine** — It compares the customer's address with the one on record, part by part.
+- **One-click address search** — A rule-based, one-click search of map and address sources, so that all answers for an address are in one place.
+- **Question desk** — Each team member's question gets a ticket and an owner, so that it is tracked until answered.
 
 ## Skills
 
@@ -40,7 +40,7 @@ Transportation Specialist I at Amazon since July 2024. I am the data point of co
 
 ## Hackathons
 
-- **[AI help desk for the team]()** — Internal Gen AI hackathon, Amazon, 2026 (2026). A proof of concept that answers a team member's question inside the work tool, from the process guide and from answers that managers approved..
+- **[AI help desk for the team]()** — Internal generative AI hackathon, Amazon, 2026 (2026). A proof of concept that answers a team member's question inside the work tool, from the team's written rules and from answers that managers approved..
 
 ## Certifications & Awards
 

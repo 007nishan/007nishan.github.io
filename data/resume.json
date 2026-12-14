@@ -9,13 +9,13 @@
   },
   "basics": {
     "name": "Nishanur Rahman",
-    "label": "Data POC - RDR - Last Mile Analytics and Quality | Building Gen AI & Automation for Last Mile Delivery Quality at Amazon | LLMs, RAG, Agentic AI, ML | BS Data Science student @ IIT Madras | Ex-TA, NPTEL Joy of Computing",
+    "label": "Data POC - RDR - Last Mile Analytics and Quality | Building generative AI, machine learning and automation so Amazon packages reach the right place | BS Data Science student, IIT Madras | Former Python teaching assistant",
     "image": "assets/profile.jpg",
     "imageAbsolute": "https://007nishan.github.io/assets/profile.jpg",
     "email": "nishan.rahman@yahoo.com",
     "phone": "+91-885-3185-390",
     "url": "https://007nishan.github.io/",
-    "summary": "Transportation Specialist I at Amazon since July 2024. I am the data point of contact for Repeat Defect Reduction (RDR) in Last Mile Analytics and Quality. I apply machine-learning methods to large delivery and quality data sets, and I raise data issues and patterns. With the team, I make otherwise complex Gen AI and automation products for Last Mile delivery quality: next-generation automated quality tools with direct customer impact, a third-party address search tool, an address-check engine, an AI-agent pilot, a Gen AI answer helper, a live help desk and a ticket desk for process questions. I work with Python, SQL, JavaScript, large language models and AWS. I am studying for a BS in Data Science and Applications at IIT Madras, after a B.Tech in Mechanical Engineering.",
+    "summary": "Some addresses have the same delivery problem more than once. I use data and AI to reduce these repeat problems. I joined Amazon in July 2024 as a Transportation Specialist I. I am the data point of contact (POC) for Repeat Defect Reduction (RDR) in Last Mile Analytics and Quality. I study the delivery data first. Then, with my team, I make complex AI and automation products from what it shows: delivery-location tools, two address checks, a generative AI answer helper, a question desk, a live help desk and dashboards. I am studying for a Bachelor of Science (BS) in Data Science and Applications at IIT Madras, after a Bachelor of Technology in Mechanical Engineering.",
     "location": {
       "city": "Bengaluru",
       "region": "Karnataka",
@@ -57,47 +57,57 @@
       "startDate": "2024-07",
       "endDate": null,
       "url": "https://www.amazon.com/",
-      "summary": "I am the data point of contact for Repeat Defect Reduction (RDR) in Last Mile Analytics and Quality at Amazon. As the data point of contact, I apply machine-learning methods to large delivery and quality data sets, prepare insights for reports, and raise data issues and patterns. With the team, I investigate their causes.",
+      "summary": "I am the data point of contact (POC) for Repeat Defect Reduction (RDR) in Last Mile Analytics and Quality. I study large delivery data sets with machine-learning methods and write findings for reports. I report wrong or missing data and repeating patterns to the teams responsible. With my team, I investigate the causes.",
       "highlights": [
         {
           "name": "Next-generation automated quality tools",
-          "description": "Tools with direct customer impact. They help correct the delivery locations that drivers use, so that packages reach the right place. One, an address-mismatch check, stacks gradient-boosted decision trees and pattern rules with a logistic regression, and answers only when confident. Built on 4,267 labelled real cases, it was right on 98.7% of firm answers on 1,418 cases kept apart.",
-          "x_shortDescription": "Automated quality tools with direct customer impact; one stacks gradient-boosted trees and rules with a logistic regression (98.7% right on firm answers)."
+          "description": "Tools with direct customer impact: they help correct the delivery locations that drivers use, so that packages reach the right place.",
+          "x_shortDescription": "They help correct the delivery locations that drivers use."
         },
         {
-          "name": "Third-party address search tool and address-check engine",
-          "description": "The search tool sorts each case with an ordered decision list with explicit tie-breaks, built from 502 real cases and tested on a held-out 35%. The engine parses addresses to the USPS Publication 28 standard. It compares parts with edit distance and Jaro-Winkler similarity, types each difference with a decision list, and scores sources with a Wilson lower bound. It passed a 131-case regression test.",
-          "x_shortDescription": "An ordered decision list for third-party search; edit distance, Jaro-Winkler similarity and a decision list for address checks."
+          "name": "Delivery-instructions check",
+          "description": "It tells whether the instructions for an address name a different address. It uses machine learning, trained on real past cases and tested on cases it had not seen. When unsure, it asks a person to review, so that instructions that would send a package to the wrong address are caught.",
+          "x_shortDescription": "Machine learning that finds delivery instructions naming a different address; a person reviews when it is unsure."
         },
         {
-          "name": "Live help desk, with an AI-agent pilot",
-          "description": "A live help desk that sends each team member's question to an expert who is free now and records the answer. We also built and tested a pilot version on an AI agent.",
-          "x_shortDescription": "Sends each team member's question to an expert who is free now; a pilot version on an AI agent was built and tested."
+          "name": "Address-check engine",
+          "description": "It compares the customer's address with the one on record, part by part. It allows for small spelling differences, so that wrong records are found.",
+          "x_shortDescription": "Compares addresses part by part and allows for small spelling differences."
         },
         {
-          "name": "Ticket desk for process questions",
-          "description": "A ticket desk that gives each process question a ticket and an answer. It runs end to end, with service-level clocks, escalation, hand-over when a manager is away, and a trail for every ticket. Four teams use it.",
-          "x_shortDescription": "A ticket and an answer for each process question, with service-level clocks and escalation; four teams use it."
+          "name": "One-click address search",
+          "description": "A rule-based, one-click search of map and address sources, so that all answers for an address are in one place.",
+          "x_shortDescription": "All map and address answers for an address in one place."
         },
         {
-          "name": "Gen AI answer helper",
-          "description": "An answer helper that suggests answers from the process guide, with its sections. Managers approve each answer, and the approved answers improve the next ones.",
-          "x_shortDescription": "Suggests answers from the process guide; managers approve each answer."
+          "name": "Question desk",
+          "description": "Each team member's question gets a ticket and an owner, so that it is tracked until answered. Other teams use it too.",
+          "x_shortDescription": "Each question gets a ticket and an owner until it is answered."
+        },
+        {
+          "name": "Live help desk",
+          "description": "A team member sends a question to an expert who is free now, so that help comes while they work. We also tested a trial version on an AI agent.",
+          "x_shortDescription": "Sends a question to an expert who is free now; a trial version on an AI agent was tested."
+        },
+        {
+          "name": "Generative AI answer helper",
+          "description": "It suggests answers from the team's written rules. A manager approves each answer, so that it follows the rules.",
+          "x_shortDescription": "Suggests answers from the team's written rules; a manager approves each one."
         },
         {
           "name": "Dashboards",
-          "description": "A web dashboard for quality before and after appeal, with views for each role, and a dashboard with the daily case numbers, refreshed each day.",
-          "x_shortDescription": "Quality before and after appeal, and the daily case numbers."
+          "description": "Dashboards of work quality and daily case counts, so that the team uses the same figures.",
+          "x_shortDescription": "Work quality and daily case counts."
         },
         {
           "name": "Daily case lists",
-          "description": "The daily case lists for the team, made from the quality data, with every count checked.",
-          "x_shortDescription": "The daily case lists, with every count checked."
+          "description": "Daily lists of cases to review. I check every count against the source data, so that work starts on the right cases.",
+          "x_shortDescription": "Daily lists of cases to review, with every count checked."
         },
         {
           "name": "Earlier work",
-          "description": "A check that flags addresses likely to be escalated, and data mining and cleaning for an address-learning model.",
-          "x_shortDescription": "An escalation-risk check, and data work for an address-learning model."
+          "description": "A check for addresses with repeat problems likely to be escalated, and data mining and cleaning for Amazon's address system.",
+          "x_shortDescription": "An escalation check, and data work for Amazon's address system."
         }
       ]
     },
@@ -119,7 +129,7 @@
           "description": "Set a daily problem at the level of the class, so students practised solving problems on their own."
         },
         {
-          "name": "Daily doubt clearing",
+          "name": "Answers to student questions",
           "description": "Answered student questions one to one through tickets, and explained each idea until it was clear."
         },
         {
@@ -178,9 +188,9 @@
   "x_hackathons": [
     {
       "name": "AI help desk for the team",
-      "event": "Internal Gen AI hackathon, Amazon, 2026",
+      "event": "Internal generative AI hackathon, Amazon, 2026",
       "url": "",
-      "tagline": "A proof of concept that answers a team member's question inside the work tool, from the process guide and from answers that managers approved.",
+      "tagline": "A proof of concept that answers a team member's question inside the work tool, from the team's written rules and from answers that managers approved.",
       "year": "2026",
       "status": "Built as a proof of concept and submitted to the hackathon.",
       "highlights": [
@@ -190,11 +200,11 @@
         },
         {
           "name": "Step-by-step case check",
-          "description": "The helper confirms each fact of the case with the person, then walks the case through the steps of the process guide and flags the step where the case does not follow it."
+          "description": "The helper confirms each fact of the case with the person, then walks the case through the steps of the team's written rules and flags the step where the case does not follow them."
         },
         {
           "name": "Every answer has a source",
-          "description": "Each answer cites a section of the process guide or a past approved answer. When it cannot, the ticket goes to a manager with a 24-hour service-level target."
+          "description": "Each answer cites a section of the team's written rules or a past approved answer. When it cannot, the ticket goes to a manager."
         },
         {
           "name": "Learns from managers",
@@ -458,8 +468,8 @@
     }
   ],
   "x_linkedin": {
-    "headline": "Data POC - RDR - Last Mile Analytics and Quality | Building Gen AI & Automation for Last Mile Delivery Quality at Amazon | LLMs, RAG, Agentic AI, ML | BS Data Science student @ IIT Madras | Ex-TA, NPTEL Joy of Computing",
-    "about": "I am a Transportation Specialist I at Amazon since July 2024. I am the data point of contact for Repeat Defect Reduction (RDR) in Last Mile Analytics and Quality.\n\nI apply machine-learning methods to large data sets, prepare insights for reports, and raise data issues and patterns.\n\nWith the team, I make otherwise complex Gen AI and automation products for Last Mile delivery quality, each tested on real case data:\n\n- Next-generation automated quality tools with direct customer impact: they help correct the delivery locations that drivers use, so that packages reach the right place.\n- A third-party address search tool, an ordered decision list built from 502 real cases.\n- An address-check engine that uses USPS Publication 28 parsing, edit distance, Jaro-Winkler similarity, an ordered decision list and Wilson lower bounds; it passed a 131-case regression test.\n- An address-mismatch check that stacks gradient-boosted decision trees and pattern rules with a logistic regression. On 1,418 cases kept apart, it was right on 98.7% of its firm answers.\n- A live help desk that sends each team member's question to an expert who is free now, with a pilot version on an AI agent.\n- A ticket desk for process questions that runs end to end, with service-level clocks, escalation and a trail for every ticket; four teams use it.\n- A Gen AI answer helper that suggests answers from the process guide; managers approve each answer.\n- Dashboards for quality and the daily case numbers.\n\nBefore Amazon I was a teaching assistant for NPTEL's \"Joy of Computing using Python\".\n\nI am studying for a BS in Data Science at IIT Madras.",
-    "note": "Rewritten 14 Dec 2026 in plain words with true dates; build_linkedin.py renders these as they are."
+    "headline": "Data POC - RDR - Last Mile Analytics and Quality | Building generative AI, machine learning and automation so Amazon packages reach the right place | BS Data Science student, IIT Madras | Former Python teaching assistant",
+    "about": "Some addresses have the same delivery problem more than once. For example, the delivery location that drivers use for an address can be in the wrong place. I use data and AI to reduce these repeat problems.\n\nI joined Amazon in July 2024. At Amazon, this work is called Repeat Defect Reduction (RDR). I am the data point of contact (POC) for RDR in Last Mile Analytics and Quality. Last Mile is the final step of a delivery, to the customer's door. In RDR, each address that the team reviews is a case.\n\nI study the delivery data first. Then, with my team, I make complex AI and automation products from what it shows. They include delivery-location tools, two address checks, a generative AI answer helper, a question desk, a live help desk and dashboards. We make and test the location and address tools on real past cases. Under Experience below, each product has one line on what it is for.\n\nI am studying for a Bachelor of Science (BS) in Data Science and Applications at IIT Madras. Since 2025, I have earned course certificates in machine learning, generative AI, AI agents and responsible AI. Each certificate is listed with its issuer under Licenses and certifications.\n\nI earned my first degree in 2016: a Bachelor of Technology in Mechanical Engineering from Sam Higginbottom University of Agriculture, Technology And Sciences. In September 2016, IAEME Publication published a paper I co-wrote on a solar power design for a school library. Before Amazon, from December 2023 to April 2024, I was a teaching assistant for \"Joy of Computing using Python\". It is an online course from the National Programme on Technology Enhanced Learning (NPTEL).\n\nMy portfolio and CV are in the Featured section.\n\nViews are my own.",
+    "note": "Rewritten 14 Dec 2026 in plain public words, matched to the LinkedIn profile."
   }
 }
