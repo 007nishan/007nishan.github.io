@@ -53,7 +53,7 @@ def build_jsonld(d):
         "@context": "https://schema.org",
         "@type": "Person",
         "name": b["name"],
-        "jobTitle": b["label"],
+        "jobTitle": d["work"][0]["position"],
         "email": f"mailto:{b['email']}",
         "url": b["url"],
         "image": b.get("imageAbsolute", b["image"]),
@@ -135,7 +135,7 @@ def main():
     # use, but are NOT surfaced on the public site.
     cv_downloads = [
         {"file": "Nishanur_Rahman_CV_Full.pdf", "label": "Resume",
-         "hint": "Complete record — every role, project & certification"},
+         "hint": "The full CV as a PDF"},
     ]
 
     # Only CV-relevant data is passed to the public page. Internal-only sections

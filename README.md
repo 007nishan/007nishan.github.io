@@ -1,5 +1,5 @@
 <h1 align="center">Nishanur Rahman</h1>
-<p align="center"><em>Building Gen AI & Automation at Amazon | LLMs, RAG, Agentic AI, ML | Data Science @ IIT Madras | Ex-TA, NPTEL Joy of Computing | Python · AWS</em></p>
+<p align="center"><em>Transportation Specialist I at Amazon | Slack workflows, AI helpers on AWS and RDR audit tools | BS Data Science student, IIT Madras</em></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/007cn/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a> <a href="https://github.com/007nishan"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a> <a href="https://orcid.org/0009-0007-8012-0182"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"></a> <a href="https://x.com/NishanXX7"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
@@ -14,15 +14,15 @@
 
 ## About
 
-Operations and Data Science professional at Amazon with 3+ years building Gen AI and LLM-powered automation for Last-Mile operations: self-improving RAG assistants, real-time quality dashboards, and AWS SLA engines that reduce operational defects. Experienced with LLMs, RAG, Reinforcement Learning, Python, and AWS. Pursuing a BS in Data Science and Applications at IIT Madras; background in Mechanical Engineering.
+Transportation Specialist I at Amazon since July 2024, in the Repeat Defect Reduction (RDR) program of Last Mile Analytics and Quality (LMAQ). I make Slack workflows that bring every SOP doubt to an answer, and AI answer helpers on AWS. I also make browser tools for the RDR audits, and daily dashboards and data files. I work with Python, SQL, JavaScript, large language models and AWS. I am studying for a BS in Data Science and Applications at IIT Madras, after a B.Tech in Mechanical Engineering.
 
-## Currently — Transportation Specialist @ Amazon
+## Currently — Transportation Specialist I @ Amazon
 
-- **Resolve-It — LLM Powered Andon Cord** — Built an LLM-powered Andon Cord that lets auditors raise SOP doubts from GeoStudio.
-- **Real-Time Revert Dashboard** — Built an internal web application transforming manual quality reporting into an always-current intelligence platform.
-- **Slack Workflow Based Andon Cord** — Deployed Slack-based Andon Cord workflows for multiple teams across Amazon's Last Mile Analytics and Quality (LMAQ) organization.
-- **RDR Automation Platform (Browser-based)** — Built a browser-based automation suite (Tampermonkey userscripts) on the team's GeoEditor/RDR audit tool that turned a largely manual platform into an automation-powered one.
-- **AWS Hosted SLA Engine and Dashboard for Slack Workflow** — Engineered an SLA tracking engine monitoring ticket lifecycle metrics — raise-to-resolution time, escalation rates, and manager approval timelines.
+- **Query Workflow (Slack)** — A Slack workflow for questions on the RDR SOP, processes and tools.
+- **Query Workflow for other LMAQ teams** — I set up the same workflow for three more LMAQ teams: DSP Cortex GeoStudio, Cortex geocoding audit and RSQ Cortex.
+- **Live Doubt Workflow** — A Slack workflow that sends each live doubt from the floor to the next available point of contact (POC) and records the answer.
+- **SLA Engine for the Query Workflow (AWS)** — A web app on AWS that runs the Query Workflow end to end.
+- **Resolve-It, an answer helper for SOP doubts (AWS)** — An answer helper on AWS for doubts on the RDR SOP.
 
 ## Skills
 
@@ -35,12 +35,12 @@ Operations and Data Science professional at Amazon with 3+ years building Gen AI
 
 ## Education
 
-- **Bachelor of Science (BS) in Data Science and Applications** — Indian Institute of Technology, Madras (Pursuing)
+- **Bachelor of Science (BS) in Data Science and Applications** — Indian Institute of Technology, Madras (Studying now)
 - **Bachelor of Technology in Mechanical Engineering** — Sam Higginbottom University of Agriculture, Technology and Sciences (SHUATS) · CGPA: 8.88 (Sep 2016)
 
 ## Hackathons
 
-- **[Resolve-It 2.0 — Self-Improving GenAI Andon Cord](https://hack.amazon.com/#lmaqgenai2026/ideas/138436)** — LMAQ GenAI Hackathon 2026 (2026). Real-time conversational bot, specialized per team, that evolves Resolve-It into a self-improving embedded assistant — grounded RAG with human-in-the-loop, verified-leadership feedback.
+- **[AI SPOC (Resolve-It 2.0): an AI point of contact for RDR auditors]()** — LMAQ Gen AI Hackathon 2026 (2026). A proof of concept (POC) that answers an auditor's doubt inside GeoStudio from the RDR SOP and from answers that managers approved..
 
 ## Certifications & Awards
 
@@ -67,4 +67,4 @@ Operations and Data Science professional at Amazon with 3+ years building Gen AI
 </p>
 
 ---
-<p align="center"><sub>Last updated 2026-07-25 · <a href="https://007nishan.github.io/">https://007nishan.github.io/</a></sub></p>
+<p align="center"><sub>Last updated 2026-12-14 · <a href="https://007nishan.github.io/">https://007nishan.github.io/</a></sub></p>

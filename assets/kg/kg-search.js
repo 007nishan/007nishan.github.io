@@ -157,7 +157,7 @@
     box.innerHTML = "";
     var hits = results.filter(function (r) { return r.score > 0.01; });
     if (!hits.length) {
-      box.innerHTML = '<p class="muted">No close matches. Try terms like "RAG", "automation", "reinforcement learning", or "teaching".</p>';
+      box.innerHTML = '<p class="muted">Nothing close was found. Try a word such as automation, dashboard or teaching.</p>';
       return;
     }
     hits.forEach(function (r) {
@@ -204,13 +204,13 @@
       .then(function (data) {
         MODEL = data;
         input.disabled = false;
-        input.placeholder = "e.g. who built RAG systems? / automation / teaching";
+        input.placeholder = "For example: automation, dashboard, teaching";
         input.addEventListener("input", debounce(onQuery, 120));
         onQuery();
       })
       .catch(function (e) {
         var box = document.getElementById("kg-results");
-        if (box) box.innerHTML = '<p class="muted">Search index failed to load.</p>';
+        if (box) box.innerHTML = '<p class="muted">The search could not load. Please reload the page.</p>';
         if (window.console) console.error("[kg-search] load failed", e);
       });
   }

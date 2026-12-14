@@ -3,19 +3,19 @@
   "meta": {
     "canonical": "https://007nishan.github.io/",
     "version": "1.0.0",
-    "lastModified": "2026-07-25",
+    "lastModified": "2026-12-14",
     "note": "SINGLE SOURCE OF TRUTH. Edit ONLY this file. All artifacts (website, CV .tex/PDF/DOCX, LinkedIn blocks, knowledge graph) are regenerated from it by `python build/build.py`. See README.md.",
     "standard": "JSON Resume (jsonresume.org/schema) v1.0.0, extended with x_* namespaced fields for site-specific content."
   },
   "basics": {
     "name": "Nishanur Rahman",
-    "label": "Building Gen AI & Automation at Amazon | LLMs, RAG, Agentic AI, ML | Data Science @ IIT Madras | Ex-TA, NPTEL Joy of Computing | Python · AWS",
+    "label": "Transportation Specialist I at Amazon | Slack workflows, AI helpers on AWS and RDR audit tools | BS Data Science student, IIT Madras",
     "image": "assets/profile.jpg",
     "imageAbsolute": "https://007nishan.github.io/assets/profile.jpg",
     "email": "nishan.rahman@yahoo.com",
     "phone": "+91-885-3185-390",
     "url": "https://007nishan.github.io/",
-    "summary": "Operations and Data Science professional at Amazon with 3+ years building Gen AI and LLM-powered automation for Last-Mile operations: self-improving RAG assistants, real-time quality dashboards, and AWS SLA engines that reduce operational defects. Experienced with LLMs, RAG, Reinforcement Learning, Python, and AWS. Pursuing a BS in Data Science and Applications at IIT Madras; background in Mechanical Engineering.",
+    "summary": "Transportation Specialist I at Amazon since July 2024, in the Repeat Defect Reduction (RDR) program of Last Mile Analytics and Quality (LMAQ). I make Slack workflows that bring every SOP doubt to an answer, and AI answer helpers on AWS. I also make browser tools for the RDR audits, and daily dashboards and data files. I work with Python, SQL, JavaScript, large language models and AWS. I am studying for a BS in Data Science and Applications at IIT Madras, after a B.Tech in Mechanical Engineering.",
     "location": {
       "city": "Bengaluru",
       "region": "Karnataka",
@@ -52,62 +52,97 @@
     {
       "name": "Amazon",
       "location": "Bengaluru, India (On-site)",
-      "position": "Transportation Specialist",
+      "position": "Transportation Specialist I",
       "x_employment": "Full-time",
-      "startDate": "2024-08",
+      "startDate": "2024-07",
       "endDate": null,
       "url": "https://www.amazon.com/",
-      "summary": "Building Gen AI-driven quality systems for Last Mile operations — self-improving RAG assistants, real-time dashboards, and SLA engines that prevent customer-facing defects.",
+      "summary": "I work in the RDR program of LMAQ. I make Slack workflows, AI helpers on AWS and browser tools for RDR auditors. They help auditors get answers to their doubts, follow the RDR SOP and do repeated steps faster.",
       "highlights": [
         {
-          "name": "Resolve-It — LLM Powered Andon Cord",
-          "description": "Built an LLM-powered Andon Cord that lets auditors raise SOP doubts from GeoStudio. It runs semantic retrieval against Policy 2.0 and verified responses and returns SOP-grounded answers instantly, with AI suggestions for POC validation. Implements Human-Feedback Reinforcement Learning — managers approve, reject, or edit responses daily, making the system self-improving.",
-          "x_shortDescription": "Built an LLM-powered Andon Cord for auditor SOP doubts — returns verified, SOP-grounded answers, self-improving through Human-Feedback Reinforcement Learning."
+          "name": "Query Workflow (Slack)",
+          "description": "A Slack workflow for questions on the RDR SOP, processes and tools. A form gives each question a ticket number and posts it to the team channel and the managers' channel. A manager answers it or assigns it to another manager. The answer goes to the auditor by direct message and to the team channel. The auditor can ask for a clarification. Every step is saved in a Slack list.",
+          "x_shortDescription": "A Slack workflow that gives each SOP, process or tool question a ticket and brings the manager's answer back to the auditor and the team."
         },
         {
-          "name": "Real-Time Revert Dashboard",
-          "description": "Built an internal web application transforming manual quality reporting into an always-current intelligence platform. Managers upload daily revert case batches; system auto-identifies unique cases and computes role-aware KPIs on every page request — Pre-Appeal Quality, Post-Appeal Quality, Volume Trends, and Reason Distribution. Role-based views for auditors, managers, and skip-level leaders — eliminating ad-hoc reporting entirely.",
-          "x_shortDescription": "Built an internal web app computing role-aware quality KPIs on every request for auditors, managers, and skip-level leaders; replaced manual reporting."
+          "name": "Query Workflow for other LMAQ teams",
+          "description": "I set up the same workflow for three more LMAQ teams: DSP Cortex GeoStudio, Cortex geocoding audit and RSQ Cortex.",
+          "x_shortDescription": "The same workflow for three more LMAQ teams: DSP Cortex GeoStudio, Cortex geocoding audit and RSQ Cortex."
         },
         {
-          "name": "Slack Workflow Based Andon Cord",
-          "description": "Deployed Slack-based Andon Cord workflows for multiple teams across Amazon's Last Mile Analytics and Quality (LMAQ) organization. Employees at any level raise SOP, process, and tool queries anonymously; each gets a unique Ticket ID and routes to managers with Answer, Assign, or Check Status options. Resolutions are delivered via Slack DM and posted to the team channel — creating a two-way channel between employees and leadership and keeping dynamic procedures transparent across the org.",
-          "x_shortDescription": "Deployed Slack-based Andon Cord workflows across Amazon Last Mile Analytics and Quality (LMAQ) teams — anonymous, ticketed SOP/process/tool queries routed to managers, with resolutions shared team-wide. A two-way channel between employees and leadership."
+          "name": "Live Doubt Workflow",
+          "description": "A Slack workflow that sends each live doubt from the floor to the next available point of contact (POC) and records the answer. It was piloted in the CS defect channel from 19 Sep to 7 Oct 2026. A Tampermonkey script in GeoStudio then added one-click doubts. It shows only the POCs who are free now. It fills in the address ID (AID), the task ID (TID) and the task timer, and opens the case for the POC. It records whether each answer came within the task's time.",
+          "x_shortDescription": "A Slack workflow that sends each live doubt to the next free POC and records the answer, with a one-click doubt button in GeoStudio."
         },
         {
-          "name": "RDR Automation Platform (Browser-based)",
-          "description": "Built a browser-based automation suite (Tampermonkey userscripts) on the team's GeoEditor/RDR audit tool that turned a largely manual platform into an automation-powered one. It drives the tool the way an auditor would — signal-based automation for deterministic steps and an embedded LLM for human-judgment steps — and interacts with multiple platforms in real time over their APIs, automating cross-platform workflows that were previously manual. Includes a local learning \"Brain\" that trains on accumulating human labels, so judgment quality improves over time.",
-          "x_shortDescription": "Built a Tampermonkey automation suite on the team's GeoEditor/RDR tool — signal-based automation plus an embedded LLM for judgment steps, with real-time cross-platform API interaction that automated previously-manual workflows."
+          "name": "SLA Engine for the Query Workflow (AWS)",
+          "description": "A web app on AWS that runs the Query Workflow end to end. It reads every ticket from the Slack list and starts a service level agreement (SLA) clock for each one. It moves a late ticket from the manager to the skip-level manager, and hands tickets to another manager when one is away. A dashboard shows the full trail of each ticket. It keeps the team's manager list in step with Phone Tool. Built with Python (Flask) on Amazon EC2 behind an Application Load Balancer, with Slack sign-in.",
+          "x_shortDescription": "A web app on AWS that runs the Query Workflow end to end: SLA clocks, escalation to the skip-level manager, hand-over when a manager is away, and a trail for every ticket."
         },
         {
-          "name": "AWS Hosted SLA Engine and Dashboard for Slack Workflow",
-          "description": "Engineered an SLA tracking engine monitoring ticket lifecycle metrics — raise-to-resolution time, escalation rates, and manager approval timelines. Unresolved tickets beyond SLA are automatically escalated to leadership, ensuring zero unanswered queries. Monitoring dashboard provides leadership real-time visibility into resolution health and SLA compliance.",
-          "x_shortDescription": "Engineered an SLA engine tracking ticket lifecycle metrics with automatic escalation of breaches and a leadership monitoring dashboard."
+          "name": "Resolve-It, an answer helper for SOP doubts (AWS)",
+          "description": "An answer helper on AWS for doubts on the RDR SOP. The auditor raises a ticket from GeoStudio (Tampermonkey) or from the web page. The managers get it in Slack with an AI-suggested answer and the SOP sections it comes from. The answer comes from the RDR SOP and the answers already approved. The manager approves, edits or rejects it. The auditor gets the answer by Slack direct message, and each approved answer goes back into the knowledge base. A ticket with no answer in 4 minutes goes to the managers again. Built with Python (Flask) on Amazon EC2, Amazon Bedrock Knowledge Bases (Amazon OpenSearch Serverless and Amazon S3) and the Amazon Nova Pro model.",
+          "x_shortDescription": "An answer helper on AWS (Amazon Bedrock, Amazon Nova Pro) that suggests answers from the RDR SOP with their sections; managers approve each answer, and the approved answers improve the next ones."
+        },
+        {
+          "name": "Revert Dashboard (AWS)",
+          "description": "A web dashboard on AWS for revert cases. Managers upload the daily batch, and the dashboard finds the unique cases. It shows the quality before and after appeal, the volume trend and the reasons. Auditors, managers and senior leaders each have their own view. It replaced the manual reports. Built with Python (Flask) on Amazon EC2.",
+          "x_shortDescription": "A web dashboard on AWS that shows quality before and after appeal, volume and reasons for revert cases, with views for auditors, managers and leaders."
+        },
+        {
+          "name": "RDR browser tools (Tampermonkey)",
+          "description": "Five tools inside GeoStudio for the RDR audits. D_D_Engine is the review board for Delivery Point (DP) re-audits. DH_AID Mismatch Scenario checks the delivery hint (DH) against the address, with a USPS check. RDR SDPP Tool Issue fills the output form as a tool issue when the case has an active SDPP. RDR 3P Search runs the third-party address search. RDR Multi Edit edits more than one record at once. Each tool gathers the facts of a case and does the repeated steps; the auditor makes every audit decision.",
+          "x_shortDescription": "D_D_Engine, DH_AID Mismatch Scenario, RDR SDPP Tool Issue, RDR 3P Search and RDR Multi Edit: Tampermonkey tools that gather the facts of a case; the auditor keeps every decision."
+        },
+        {
+          "name": "RDR Repeats dashboard (Amazon Quick)",
+          "description": "An Amazon Quick dashboard with the daily numbers of the RDR repeat audits. A scheduled job refreshes its data each day.",
+          "x_shortDescription": "An Amazon Quick dashboard with the daily numbers of the RDR repeat audits, refreshed each day."
+        },
+        {
+          "name": "Daily ingestion files",
+          "description": "Scripts that make the daily list of cases for the repeat audits from the audit data. They check every count and send the files to the manager.",
+          "x_shortDescription": "Scripts that build the daily repeat-audit case list, check every count, and send the files to the manager."
+        },
+        {
+          "name": "RDR SOP knowledge graph",
+          "description": "A knowledge graph that links each tool and each team rule to the section of the RDR SOP it follows. Every answer can then point to its source.",
+          "x_shortDescription": "A knowledge graph that links each tool and rule to its section of the RDR SOP."
+        },
+        {
+          "name": "RDR language guide and checker",
+          "description": "A writing guide in the words of the RDR SOP, for the team's reports, mails and messages. A checker flags hard words and unclear lines before a text goes out.",
+          "x_shortDescription": "A writing guide in the words of the RDR SOP, and a checker for reports, mails and messages."
+        },
+        {
+          "name": "Automation in GeoStudio",
+          "description": "Tampermonkey scripts that do the fixed steps of an RDR audit the way an auditor does them. They use a large language model for the steps that need judgement, and work with other internal tools in real time.",
+          "x_shortDescription": "Scripts that do the fixed audit steps and use a large language model for the judgement steps."
         },
         {
           "name": "Project Prophesy",
-          "description": "Built a proactive detection mechanism that flags repeat-defect addresses prone to escalation using multi-signal analysis, shifting defect handling from reactive to preventive.",
-          "x_shortDescription": "Built a proactive detector flagging repeat-defect addresses via multi-signal analysis, shifting defect handling from reactive to preventive."
+          "description": "A check that uses more than one signal to flag repeat-defect addresses that are likely to be escalated. The team can then act first.",
+          "x_shortDescription": "A check that flags repeat-defect addresses that are likely to be escalated."
         },
         {
           "name": "Project Polygon",
-          "description": "Reduced Shipping & Delivery Support (SDS) expenditure by enriching the learning datasets for Global Address Management (GAM) addresses that map to multiple delivery locations.",
-          "x_shortDescription": "Reduced Shipping & Delivery Support spend by enriching GAM datasets for addresses mapping to multiple delivery locations."
+          "description": "Added learning data for Global Address Management (GAM) addresses that point to more than one delivery location. The aim was a lower Shipping and Delivery Support (SDS) cost.",
+          "x_shortDescription": "Added learning data for GAM addresses that point to more than one delivery location."
         },
         {
           "name": "Project Place Based Geocoding",
-          "description": "Merged the GAM and Geo-Tech address systems onto a single Place-Based Geocoding (PBG) learning model, eliminating the data dispersion caused by maintaining two disparate systems.",
-          "x_shortDescription": "Merged GAM and Geo-Tech address systems onto one Place-Based Geocoding model, removing dispersion from two disparate systems."
+          "description": "Moved the GAM and Geo-Tech address systems onto one Place Based Geocoding (PBG) learning model. The address data is now in one place.",
+          "x_shortDescription": "Moved GAM and Geo-Tech onto one Place Based Geocoding (PBG) model."
         },
         {
           "name": "Data Mining",
-          "description": "Corrected erroneous entries and augmented incomplete learned data points in the GAM machine-learning model, improving the completeness of its training data.",
-          "x_shortDescription": "Corrected and augmented learned data points in the GAM ML model, improving training-data completeness."
+          "description": "Corrected wrong entries and filled missing learned data points in the GAM machine learning model.",
+          "x_shortDescription": "Corrected and completed the learned data points of the GAM model."
         },
         {
           "name": "Data Sanitization",
-          "description": "Sanitized inputs to the GAM Flywheel pipeline so the automated Address Resolution Process (ARP) receives clean, correctly structured data.",
-          "x_shortDescription": "Sanitized inputs to the GAM Flywheel so the automated Address Resolution Process receives clean, structured data."
+          "description": "Cleaned the input data of the GAM Flywheel pipeline, so the automatic Address Resolution Process (ARP) gets correct input.",
+          "x_shortDescription": "Cleaned the input data of the GAM Flywheel pipeline."
         }
       ]
     },
@@ -118,23 +153,23 @@
       "x_employment": "Part-time",
       "startDate": "2023-12",
       "endDate": "2024-04",
-      "summary": "Teaching assistant for a national online Python course delivered to 60,249 students.",
+      "summary": "Teaching assistant for a national online Python course.",
       "highlights": [
         {
-          "name": "Weekly Assignment",
-          "description": "Developed comprehensive, challenging, and original assignments that extended beyond lecture content, introducing next-level concepts to build upon foundational material covered in class."
+          "name": "Weekly assignments",
+          "description": "Wrote new assignments each week that went one step beyond the lectures."
         },
         {
-          "name": "Daily Challenge Problem",
-          "description": "Assessed the overall proficiency of the cohort and posed daily problems to encourage independent problem-solving, helping students realize the subject's potential and their ability to apply concepts effectively."
+          "name": "Daily challenge problem",
+          "description": "Set a daily problem at the level of the class, so students practised solving problems on their own."
         },
         {
-          "name": "Daily Doubt Clearing",
-          "description": "Provided one-on-one, ticket-based support to resolve student queries. Evaluated each student's grasp of concepts and tailored explanations to ensure proper conceptual understanding while discouraging rote learning."
+          "name": "Daily doubt clearing",
+          "description": "Answered student questions one to one through tickets, and explained each idea until it was clear."
         },
         {
-          "name": "Impact",
-          "description": "Delivered course to 60,249 students, with 24,330 registrations and 12,432 successful certifications."
+          "name": "Course size",
+          "description": "60,249 learners enrolled, 24,330 registered for the exam and 12,432 earned the certificate."
         }
       ]
     },
@@ -148,8 +183,8 @@
       "summary": "",
       "highlights": [
         {
-          "name": "Served as HR Lead",
-          "description": "Led event coordination, supervised automation tool development, managed hospitality, and maintained multi-level data records, ensuring transparency and efficiency."
+          "name": "HR lead",
+          "description": "Led the event coordination and the hospitality, guided the building of an automation tool, and kept the event records."
         }
       ]
     },
@@ -163,8 +198,8 @@
       "summary": "",
       "highlights": [
         {
-          "name": "Served as HR Associate",
-          "description": "Leveraged event coordination and hospitality. Maintained multi-level data records and generated related reports."
+          "name": "HR associate",
+          "description": "Coordinated events and hospitality, kept the event records and prepared reports."
         }
       ]
     },
@@ -172,43 +207,47 @@
       "name": "NTPC",
       "location": "On-site",
       "position": "Industrial Training",
-      "x_employment": "Ref. No: 08/HR/EDC/1.22/ Reg. No. 2044",
+      "x_employment": "",
       "startDate": "2016",
       "endDate": "2016",
-      "x_dateDisplay": "Ref. No: 08/HR/EDC/1.22/ Reg. No. 2044",
+      "x_dateDisplay": "2016",
       "summary": "",
       "highlights": [
         {
-          "name": "Power Plant Engineering",
-          "description": "Rigorously studied various Power Generation processes - from plant establishment to power generation."
+          "name": "Power plant engineering",
+          "description": "Studied the steps of power generation in a thermal power plant, from plant set-up to generation."
         }
       ]
     }
   ],
   "x_hackathons": [
     {
-      "name": "Resolve-It 2.0 — Self-Improving GenAI Andon Cord",
-      "event": "LMAQ GenAI Hackathon 2026",
-      "url": "https://hack.amazon.com/#lmaqgenai2026/ideas/138436",
-      "tagline": "Real-time conversational bot, specialized per team, that evolves Resolve-It into a self-improving embedded assistant — grounded RAG with human-in-the-loop, verified-leadership feedback",
+      "name": "AI SPOC (Resolve-It 2.0): an AI point of contact for RDR auditors",
+      "event": "LMAQ Gen AI Hackathon 2026",
+      "url": "",
+      "tagline": "A proof of concept (POC) that answers an auditor's doubt inside GeoStudio from the RDR SOP and from answers that managers approved.",
       "year": "2026",
-      "status": "Prototype submitted for review with the Data Governance team.",
+      "status": "Built as a POC and presented at the hackathon.",
       "highlights": [
         {
-          "name": "Live Conversational Bot",
-          "description": "Enhanced Resolve-It into a chatbot embedded directly in GeoStudio that loads live case context, letting auditors converse for instant, SOP-grounded guidance — making the system faster and more robust than the original tool."
+          "name": "Help button in GeoStudio",
+          "description": "One click opens a ticket and reads the case on the screen. It reads the AID, the TID, the defect type, the delivery history, the DP, the geofence, the delivery hints and the proof of delivery (POD) photos."
         },
         {
-          "name": "Grounded RAG + Guardrails",
-          "description": "Answers are generated only from retrieved program SOPs, anecdotes, and manager-approved resolutions, with three layers of reliability — source grounding, contextual grounding checks, and confidence thresholds that route low-certainty responses to manager review."
+          "name": "Case check in 9 steps",
+          "description": "The helper confirms each fact of the case with the auditor, one at a time. It then walks the case through the 9 steps of the RDR SOP and flags the step where the case does not follow the SOP. It never gives the final audit result; the auditor decides."
         },
         {
-          "name": "Human-in-the-Loop Ticketing",
-          "description": "A “Disagree” button raises a ticket the moment the AI's answer is unsatisfactory or beyond scope; manager-resolved tickets are re-ingested into the Knowledge Base with elevated retrieval priority, creating a continuous self-improving loop."
+          "name": "Every answer has a source",
+          "description": "Each answer cites an RDR SOP section or a past approved answer. When it cannot, the ticket goes to a manager with a 24-hour SLA, and the answer comes back by Slack direct message."
         },
         {
-          "name": "Impact",
-          "description": "Designed to support 300+ auditors across 3 sites served by only 14 SPOCs, recovering ~50% of SPOC bandwidth (~7 FTEs / ~14,560 hours annually) and shifting error detection from downstream QC to the point of decision."
+          "name": "Learns from managers",
+          "description": "Managers approve or reject each answer. Approved answers are written to Amazon S3 and added to the Amazon Bedrock knowledge base, so the next answers are better."
+        },
+        {
+          "name": "Built on AWS",
+          "description": "Amazon EC2 and Amazon RDS for PostgreSQL. Amazon Bedrock Knowledge Bases with the Amazon Nova Pro model, and Bedrock Data Automation for the pictures in PDF files. Slack sign-in."
         }
       ]
     }
@@ -221,7 +260,7 @@
       "studyType": "Bachelor of Science (BS)",
       "startDate": "",
       "endDate": "",
-      "x_dateDisplay": "Pursuing",
+      "x_dateDisplay": "Studying now",
       "courses": [
         "Machine Learning",
         "Statistics",
@@ -406,10 +445,10 @@
       "name": "Hobbies",
       "keywords": [
         "Writing",
-        "Public Speaking",
-        "Reading about AI/ML advancements",
-        "Problem Solving",
-        "Open Source Exploration",
+        "Public speaking",
+        "Reading about AI and machine learning",
+        "Problem solving",
+        "Open-source projects",
         "Cricket"
       ]
     }
@@ -468,8 +507,8 @@
     }
   ],
   "x_linkedin": {
-    "headline": "Building Gen AI & Automation at Amazon | LLMs, RAG, Agentic AI, ML | Data Science @ IIT Madras | Ex-TA, NPTEL Joy of Computing | Python · AWS",
-    "about": "I build Gen AI, LLM, and automation systems for Amazon's Last-Mile operations — reducing defects and turning manual work into automation.\n\nFrom mechanical engineering to data science, over 3+ years, my focus is simple: use AI to fix operational problems at scale.\n\nWhat I've built at Amazon:\n\n• Resolve-It — an LLM \"Andon Cord\" giving auditors verified, SOP-grounded answers that improve daily from human feedback (RAG + HFRL).\n• Resolve-It 2.0 — a team-specialized conversational bot that keeps learning from leadership feedback, stays grounded, and tickets on SLA. Built for a Gen AI hackathon, scoped to serve 300+ auditors across 3 sites.\n• RDR Automation Platform — browser automation that turned a manual audit tool into an automated one, with an LLM for judgment calls and real-time cross-platform APIs.\n• Slack Andon Cord — anonymous, ticketed Q&A across LMAQ teams; a two-way channel between employees and leadership.\n• Revert Dashboard + AWS SLA Engine — live quality KPIs and automatic SLA escalation.\n\nBefore Amazon, I was a Teaching Assistant for NPTEL's \"Joy of Computing using Python\" — where my journey began — supporting one of its 60,000-student cohorts.\n\nToolkit: Python, SQL, LLMs, RAG, Reinforcement Learning, PyTorch, TensorFlow, Flask, AWS.\n\nPursuing a BS in Data Science at IIT Madras. Open to talking about applied AI/ML and LLM systems.",
-    "note": "Approved 2026-07-25. Zero-temperature Amazon-style copy; build_linkedin.py renders these verbatim."
+    "headline": "Transportation Specialist I at Amazon | Slack workflows, AI helpers on AWS and RDR audit tools | BS Data Science student, IIT Madras",
+    "about": "I am a Transportation Specialist I at Amazon since July 2024, in the Repeat Defect Reduction (RDR) program of Last Mile Analytics and Quality (LMAQ). I build tools that help RDR auditors get answers to their doubts and follow the RDR SOP.\n\nWhat I have built at Amazon:\n\n- Query Workflow: a Slack workflow that gives each SOP, process or tool question a ticket and an answer; also set up for three more LMAQ teams.\n- SLA Engine on AWS: runs the Query Workflow end to end, with SLA clocks, escalation and a trail for every ticket.\n- Live Doubt Workflow: sends each live doubt to the next free POC, with a one-click doubt button in GeoStudio.\n- Resolve-It on AWS: suggests answers from the RDR SOP with Amazon Bedrock and Amazon Nova Pro; managers approve each answer.\n- Revert Dashboard on AWS: quality before and after appeal, with views for auditors, managers and leaders.\n- AI SPOC, presented at the LMAQ Gen AI Hackathon 2026: an AI point of contact inside GeoStudio.\n- RDR browser tools: D_D_Engine, DH_AID Mismatch Scenario, RDR SDPP Tool Issue, RDR 3P Search, RDR Multi Edit.\n\nBefore Amazon I was a teaching assistant for NPTEL's \"Joy of Computing using Python\".\n\nI am studying for a BS in Data Science at IIT Madras.",
+    "note": "Rewritten 14 Dec 2026 in plain words with true dates; build_linkedin.py renders these as they are."
   }
 }
