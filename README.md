@@ -18,8 +18,8 @@ Transportation Specialist I at Amazon since July 2024. I am the data point of co
 
 ## Currently — Transportation Specialist I @ Amazon
 
-- **Next-generation automated quality tools** — Tools with direct customer impact, built and tested on real case data.
-- **Third-party address search tool and address-check engine** — A tool that runs the third-party map and address checks for a case in one click, and an engine that checks addresses, built through extended training rounds and tested on real cases.
+- **Next-generation automated quality tools** — Tools with direct customer impact.
+- **Third-party address search tool and address-check engine** — The search tool sorts each case with an ordered decision list with explicit tie-breaks, built from 502 real cases and tested on a held-out 35%.
 - **Live help desk, with an AI-agent pilot** — A live help desk that sends each team member's question to an expert who is free now and records the answer.
 - **Ticket desk for process questions** — A ticket desk that gives each process question a ticket and an answer.
 - **Gen AI answer helper** — An answer helper that suggests answers from the process guide, with its sections.
