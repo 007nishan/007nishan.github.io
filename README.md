@@ -1,5 +1,5 @@
 <h1 align="center">Nishanur Rahman</h1>
-<p align="center"><em>Transportation Specialist I at Amazon | Slack workflows, AI helpers on AWS and RDR audit tools | BS Data Science student, IIT Madras</em></p>
+<p align="center"><em>Data POC - RDR - Last Mile Analytics and Quality | Building Gen AI & Automation for Last Mile Delivery Quality at Amazon | LLMs, RAG, Agentic AI, ML | BS Data Science student @ IIT Madras | Ex-TA, NPTEL Joy of Computing</em></p>
 
 <p align="center">
   <a href="https://www.linkedin.com/in/007cn/"><img alt="LinkedIn" src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"></a> <a href="https://github.com/007nishan"><img alt="GitHub" src="https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white"></a> <a href="https://orcid.org/0009-0007-8012-0182"><img alt="ORCID" src="https://img.shields.io/badge/ORCID-A6CE39?style=for-the-badge&logo=orcid&logoColor=white"></a> <a href="https://x.com/NishanXX7"><img alt="X" src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x&logoColor=white"></a>
@@ -14,15 +14,15 @@
 
 ## About
 
-Transportation Specialist I at Amazon since July 2024, in the Repeat Defect Reduction (RDR) program of Last Mile Analytics and Quality (LMAQ). I make Slack workflows that bring every SOP doubt to an answer, and AI answer helpers on AWS. I also make browser tools for the RDR audits, and daily dashboards and data files. I work with Python, SQL, JavaScript, large language models and AWS. I am studying for a BS in Data Science and Applications at IIT Madras, after a B.Tech in Mechanical Engineering.
+Transportation Specialist I at Amazon since July 2024. I am the data point of contact for Repeat Defect Reduction (RDR) in Last Mile Analytics and Quality; within RDR, I am also the point of contact and technical support for its audit team. I apply machine-learning methods to large audit and delivery data sets, and I raise data issues and patterns. With the team, I build otherwise complex Gen AI and automation products for delivery-quality audits: next-generation automated audit tools with direct customer impact, a third-party address search tool, an address-check engine, an AI-agent pilot, a Gen AI answer helper on AWS and Slack workflows. I work with Python, SQL, JavaScript, large language models and AWS. I am studying for a BS in Data Science and Applications at IIT Madras, after a B.Tech in Mechanical Engineering.
 
 ## Currently — Transportation Specialist I @ Amazon
 
-- **Query Workflow (Slack)** — A Slack workflow for questions on the RDR SOP, processes and tools.
-- **Query Workflow for other LMAQ teams** — I set up the same workflow for three more LMAQ teams: DSP Cortex GeoStudio, Cortex geocoding audit and RSQ Cortex.
-- **Live Doubt Workflow** — A Slack workflow that sends each live doubt from the floor to the next available point of contact (POC) and records the answer.
-- **SLA Engine for the Query Workflow (AWS)** — A web app on AWS that runs the Query Workflow end to end.
-- **Resolve-It, an answer helper for SOP doubts (AWS)** — An answer helper on AWS for doubts on the RDR SOP.
+- **Next-generation automated audit tools** — Tools with direct customer impact, built and tested on real case data.
+- **Third-party address search tool and address-check engine** — A tool that runs the third-party map and address checks for a case in one click, and an engine that checks addresses, built through extended training rounds and tested on real cases.
+- **Live help workflow, with an AI-agent pilot** — A Slack workflow that sends each auditor's question to an expert who is free now and records the answer.
+- **Ticketing workflow in Slack, run on AWS** — A Slack workflow that gives each process question a ticket and an answer, run end to end on AWS with service-level clocks, escalation, hand-over when a manager is away, and a trail for every ticket.
+- **Gen AI answer helper (AWS)** — An answer helper on AWS (Amazon Bedrock, Amazon Nova Pro) that suggests answers from the process guide, with its sections; managers approve each answer, and the approved answers improve the next ones.
 
 ## Skills
 
@@ -40,7 +40,7 @@ Transportation Specialist I at Amazon since July 2024, in the Repeat Defect Redu
 
 ## Hackathons
 
-- **[AI SPOC (Resolve-It 2.0): an AI point of contact for RDR auditors]()** — LMAQ Gen AI Hackathon 2026 (2026). A proof of concept (POC) that answers an auditor's doubt inside GeoStudio from the RDR SOP and from answers that managers approved..
+- **[AI help desk for auditors]()** — Internal Gen AI hackathon, Amazon, 2026 (2026). A proof of concept that answers an auditor's question inside the audit tool, from the process guide and from answers that managers approved..
 
 ## Certifications & Awards
 
